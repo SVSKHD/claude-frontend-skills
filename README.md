@@ -1,4 +1,4 @@
-# CLAUDE-SKILLS-HUB
+# claude-frontend-skills
 
 A pinned, verified collection of **35 UI/UX and frontend skills** for Claude Code,
 with an idempotent installer so a fresh cloud session can restore them in one step.
@@ -17,8 +17,8 @@ This repository is the durable source that script installs from.
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/CLAUDE-SKILLS-HUB
-cd CLAUDE-SKILLS-HUB
+git clone https://github.com/SVSKHD/claude-frontend-skills
+cd claude-frontend-skills
 ./scripts/install.sh          # into ~/.claude/skills
 ./scripts/verify.sh           # confirm all 35 land correctly
 ```

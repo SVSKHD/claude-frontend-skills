@@ -34,7 +34,7 @@ session is simply on a different environment.
 2. Open `scripts/cloud-setup.sh` and set `HUB_REPO` to its URL:
 
    ```bash
-   HUB_REPO="${HUB_REPO:-https://github.com/<you>/CLAUDE-SKILLS-HUB}"
+   HUB_REPO="${HUB_REPO:-https://github.com/SVSKHD/claude-frontend-skills}"
    ```
 
 3. In claude.ai: **Settings → Claude Code → Environments**.
@@ -46,7 +46,7 @@ session is simply on a different environment.
 
    ```bash
    ls ~/.claude/skills | wc -l
-   ~/.claude/skills/../../CLAUDE-SKILLS-HUB/scripts/verify.sh   # if the hub is checked out
+   ~/.claude/skills/../../claude-frontend-skills/scripts/verify.sh   # if the hub is checked out
    ```
 
    Or just ask Claude which design skills it can see.

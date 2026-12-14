@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# CLAUDE-SKILLS-HUB updater — refresh the hub's vendored skills from upstream.
+# claude-frontend-skills updater — refresh the hub's vendored skills from upstream.
 #
 #   ./scripts/update.sh              # refresh every upstream, report drift
 #   ./scripts/update.sh --check      # report drift only, change nothing

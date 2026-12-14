@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "name": "CLAUDE-SKILLS-HUB",
+  "name": "claude-frontend-skills",
   "generated_at": "2026-12-14T13:36:37+00:00",
   "generated_by": "Claude Code session (verification pass)",
   "skill_count": 35,
@@ -1149,15 +1149,15 @@
       "model_invocable": true,
       "origin": "local",
       "upstream": {
-        "repo": "(this repository)",
-        "url": "",
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
         "commit": null,
         "commit_short": "",
         "ref": null
       },
       "license": {
         "spdx": "MIT",
-        "holder": "CLAUDE-SKILLS-HUB",
+        "holder": "claude-frontend-skills contributors",
         "redistribution": "permitted with attribution"
       },
       "dependencies": [],
@@ -1293,5 +1293,6 @@
       "ui-ux-pro-max"
     ],
     "differs_reason": "installed via the upstream's own ui-ux-pro-max-cli (npm v2.15.0), which lags the GitHub HEAD recorded here; installed corpus has 22 stacks, HEAD has 23"
-  }
+  },
+  "repository": "https://github.com/SVSKHD/claude-frontend-skills"
 }

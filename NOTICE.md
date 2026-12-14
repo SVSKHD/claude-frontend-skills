@@ -1,6 +1,6 @@
 # NOTICE — third-party attribution
 
-CLAUDE-SKILLS-HUB redistributes skills authored by other people. Every upstream
+claude-frontend-skills redistributes skills authored by other people. Every upstream
 is MIT or Apache-2.0 licensed, which permits redistribution provided the
 copyright notice and licence text travel with the copy. The full licence text
 for each upstream is in `licenses/`.

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# CLAUDE-SKILLS-HUB installer — idempotent, non-destructive.
+# claude-frontend-skills installer — idempotent, non-destructive.
 #
 #   ./scripts/install.sh                 # user level  (~/.claude/skills)
 #   ./scripts/install.sh --project       # project level (./.claude/skills)

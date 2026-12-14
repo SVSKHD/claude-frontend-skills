@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# CLAUDE-SKILLS-HUB verifier.
+# claude-frontend-skills verifier.
 #
 #   ./scripts/verify.sh                # verify installed skills (~/.claude/skills)
 #   ./scripts/verify.sh --dest DIR
