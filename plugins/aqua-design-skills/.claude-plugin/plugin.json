@@ -1,0 +1,11 @@
+{
+  "name": "aqua-design-skills",
+  "displayName": "Aqua Design Skills",
+  "version": "1.0.0",
+  "description": "35 pinned UI/UX, anti-slop, motion, accessibility, performance and frontend skills, routed by the premium-ui-ux orchestration skill.",
+  "author": { "name": "SVSKHD", "url": "https://github.com/SVSKHD" },
+  "homepage": "https://github.com/SVSKHD/claude-frontend-skills",
+  "repository": "https://github.com/SVSKHD/claude-frontend-skills",
+  "license": "MIT AND Apache-2.0",
+  "keywords": ["design", "ui-ux", "animation", "accessibility", "performance", "frontend", "anti-slop", "premium-ui-ux"]
+}

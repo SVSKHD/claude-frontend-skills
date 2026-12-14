@@ -14,7 +14,16 @@ which runs each time a container is built — not by a one-off install.
 
 This repository is the durable source that script installs from.
 
-## Quick start
+## Install as a plugin (recommended)
+
+This repository is a Claude plugin marketplace named `aqua-design`.
+
+- **claude.ai, desktop and Cowork:** Customize → Plugins → Add → Add marketplace → `SVSKHD/claude-frontend-skills`, then add **Aqua Design Skills**.
+- **Claude Code:** `claude plugin marketplace add SVSKHD/claude-frontend-skills && claude plugin install aqua-design-skills@aqua-design`
+
+What works on which surface, the upload-ZIP fallback and the limits are in `docs/MARKETPLACE.md`.
+
+## Quick start (install script)
 
 ```bash
 git clone https://github.com/SVSKHD/claude-frontend-skills
@@ -108,6 +117,7 @@ as slash commands: `/review-animations`, `/high-end-visual-design`, `/minimalist
 | `scripts/install.sh` | Installs skills. Idempotent; **never overwrites an existing skill** unless `--force`. Skills not in this hub are never touched. |
 | `scripts/verify.sh` | Checks SKILL.md, frontmatter validity, name match, supporting files, symlink resolution and declared dependencies. Exits non-zero on failure. |
 | `scripts/update.sh` | Re-clones each upstream, reports drift, refreshes vendored copies. `--check` reports without changing anything. |
+| `scripts/build-plugins.sh` | Regenerates `plugins/` (the marketplace's plugin folders) from `skills/` and `profile/`. `--check` fails when they are stale; `--zip` writes upload ZIPs to `dist/`. |
 | `scripts/cloud-setup.sh` | The environment setup script. Installs from this hub, falling back to direct upstream if the hub is unreachable. |
 
 ### install.sh options
