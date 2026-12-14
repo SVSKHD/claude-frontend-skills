@@ -24,7 +24,8 @@ log() { printf '[skills] %s\n' "$*"; }
 # ── 1. Preferred path: install from the hub ──────────────────────────────────
 if [ -n "$HUB_REPO" ]; then
   T="$(mktemp -d)"
-  if git clone --depth 1 --branch "$HUB_REF" -q "$HUB_REPO" "$T/hub" 2>/dev/null; then
+  if git clone --depth 1 --branch "$HUB_REF" -q "$HUB_REPO" "$T/hub" 2>/dev/null \
+     || git clone --depth 1 -q "$HUB_REPO" "$T/hub" 2>/dev/null; then
     log "hub cloned at $(git -C "$T/hub" rev-parse --short HEAD)"
     if [ -x "$T/hub/scripts/install.sh" ]; then
       bash "$T/hub/scripts/install.sh" --dest "$S" && HUB_OK=1

@@ -1,0 +1,149 @@
+# CLAUDE-SKILLS-HUB
+
+A pinned, verified collection of **35 UI/UX and frontend skills** for Claude Code,
+with an idempotent installer so a fresh cloud session can restore them in one step.
+
+Generated 2026-12-14T13:36:37+00:00.
+
+## Why this exists
+
+Claude Code cloud sessions run in ephemeral containers. Anything written into
+`~/.claude/skills` during a session is gone when the container is reclaimed.
+Skills therefore have to be reinstalled by the **environment's setup script**,
+which runs each time a container is built — not by a one-off install.
+
+This repository is the durable source that script installs from.
+
+## Quick start
+
+```bash
+git clone https://github.com/<you>/CLAUDE-SKILLS-HUB
+cd CLAUDE-SKILLS-HUB
+./scripts/install.sh          # into ~/.claude/skills
+./scripts/verify.sh           # confirm all 35 land correctly
+```
+
+Then restart Claude Code so it re-reads the skill directory.
+
+## Contents
+
+### `skills/design/` — 6 skills
+
+| Skill | Licence | Upstream |
+| --- | --- | --- |
+| `brand` | MIT | nextlevelbuilder/ui-ux-pro-max-skill |
+| `create-design-md` | MIT | ibelick/skills |
+| `design` | MIT | nextlevelbuilder/ui-ux-pro-max-skill |
+| `design-taste-frontend` | MIT | Leonxlnx/taste-skill |
+| `high-end-visual-design` *(by name only)* | MIT | Leonxlnx/taste-skill-classics |
+| `minimalist-ui` *(by name only)* | MIT | Leonxlnx/taste-skill-classics |
+
+### `skills/ui-ux/` — 6 skills
+
+| Skill | Licence | Upstream |
+| --- | --- | --- |
+| `baseline-ui` | MIT | ibelick/skills |
+| `impeccable` | Apache-2.0 | pbakaus/impeccable |
+| `improve-ui` | MIT | ibelick/skills |
+| `premium-ui-ux` | MIT | (this repository) |
+| `ui-styling` | MIT | nextlevelbuilder/ui-ux-pro-max-skill |
+| `ui-ux-pro-max` | MIT | nextlevelbuilder/ui-ux-pro-max-skill |
+
+### `skills/animation/` — 11 skills
+
+| Skill | Licence | Upstream |
+| --- | --- | --- |
+| `animate` | MIT | emilkowalski/skills |
+| `animation-vocabulary` | MIT | emilkowalski/skills |
+| `apple-design` | MIT | emilkowalski/skills |
+| `choreograph` | MIT | emilkowalski/skills |
+| `emil-design-eng` | MIT | emilkowalski/skills |
+| `find-animation-opportunities` | MIT | emilkowalski/skills |
+| `gestures` | MIT | emilkowalski/skills |
+| `improve-animations` | MIT | emilkowalski/skills |
+| `interrupt-ui` | MIT | emilkowalski/skills |
+| `remove-animations` | MIT | emilkowalski/skills |
+| `review-animations` *(by name only)* | MIT | emilkowalski/skills |
+
+### `skills/accessibility/` — 1 skills
+
+| Skill | Licence | Upstream |
+| --- | --- | --- |
+| `fixing-accessibility` | MIT | ibelick/skills |
+
+### `skills/performance/` — 3 skills
+
+| Skill | Licence | Upstream |
+| --- | --- | --- |
+| `animation-performance` | MIT | emilkowalski/skills |
+| `fix-layout-shift` | MIT | emilkowalski/skills |
+| `fixing-motion-performance` | MIT | ibelick/skills |
+
+### `skills/frontend/` — 5 skills
+
+| Skill | Licence | Upstream |
+| --- | --- | --- |
+| `fixing-metadata` | MIT | ibelick/skills |
+| `pinia` | MIT | antfu/skills |
+| `vite` | MIT | antfu/skills |
+| `vitest` | MIT | antfu/skills |
+| `vue` | MIT | antfu/skills |
+
+### `skills/creative/` — 3 skills
+
+| Skill | Licence | Upstream |
+| --- | --- | --- |
+| `banner-design` | MIT | nextlevelbuilder/ui-ux-pro-max-skill |
+| `design-system` | MIT | nextlevelbuilder/ui-ux-pro-max-skill |
+| `slides` | MIT | nextlevelbuilder/ui-ux-pro-max-skill |
+
+`*(by name only)*` marks skills whose upstream sets `disable-model-invocation: true`.
+Claude will not pick these up on its own — invoke them explicitly by name.
+
+## Scripts
+
+| Script | What it does |
+| --- | --- |
+| `scripts/install.sh` | Installs skills. Idempotent; **never overwrites an existing skill** unless `--force`. Skills not in this hub are never touched. |
+| `scripts/verify.sh` | Checks SKILL.md, frontmatter validity, name match, supporting files, symlink resolution and declared dependencies. Exits non-zero on failure. |
+| `scripts/update.sh` | Re-clones each upstream, reports drift, refreshes vendored copies. `--check` reports without changing anything. |
+| `scripts/cloud-setup.sh` | The environment setup script. Installs from this hub, falling back to direct upstream if the hub is unreachable. |
+
+### install.sh options
+
+```
+--project            install into ./.claude/skills instead of ~/.claude/skills
+--dest DIR           explicit destination
+--only a,b,c         subset by skill directory name
+--category ui-ux,animation
+--force              replace skills this hub owns (still never touches others)
+--link               symlink instead of copy (for local development)
+--dry-run            print what would happen
+```
+
+## Persistence
+
+Installing into a running container is temporary. To make skills survive, put
+`scripts/cloud-setup.sh` in the **environment's setup script** field:
+
+> claude.ai → Settings → Claude Code → Environments → *(the environment)* → Setup script
+
+Set `HUB_REPO` at the top of the script to this repository's URL. See
+`docs/PERSISTENCE.md` for the full procedure and the per-environment checklist.
+
+## Account-level skills
+
+`dist/skills/*.zip` holds one upload-ready archive per skill, each with
+`SKILL.md` at the archive root. See `docs/ACCOUNT-UPLOAD.md`.
+
+## Licensing
+
+Every upstream is MIT or Apache-2.0; redistribution is permitted with
+attribution. Full licence texts are in `licenses/`, per-upstream attribution
+and commit pins in `NOTICE.md`. The hub's own files are MIT (`LICENSE`).
+
+## Verification
+
+`manifest.json` records, for every skill: its real name, category, upstream
+repository and commit, licence and copyright holder, declared dependencies,
+file count and byte size, and whether Claude may invoke it automatically.
