@@ -1,0 +1,1247 @@
+{
+  "schema_version": "1.0",
+  "name": "CLAUDE-SKILLS-HUB",
+  "generated_at": "2026-12-14T13:36:37+00:00",
+  "generated_by": "Claude Code session (verification pass)",
+  "skill_count": 35,
+  "categories": {
+    "accessibility": 1,
+    "animation": 11,
+    "creative": 3,
+    "design": 6,
+    "frontend": 5,
+    "performance": 3,
+    "ui-ux": 6
+  },
+  "upstreams": [
+    {
+      "key": "taste-skill",
+      "repo": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT",
+      "copyright_holder": "Leonxlnx",
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "taste-classics",
+      "repo": "Leonxlnx/taste-skill-classics",
+      "url": "https://github.com/Leonxlnx/taste-skill-classics",
+      "license": "MIT",
+      "copyright_holder": "Leonxlnx",
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "emil",
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "license": "MIT",
+      "copyright_holder": "Emil Kowalski",
+      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "ibelick",
+      "repo": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "license": "MIT",
+      "copyright_holder": "Julien Thibeaut",
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "antfu",
+      "repo": "antfu/skills",
+      "url": "https://github.com/antfu/skills",
+      "license": "MIT",
+      "copyright_holder": "Anthony Fu",
+      "commit": "816b8d1a39fb785ebfc3a4f37fa0f3eab759e2eb",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "copyright_holder": "Paul Bakaus",
+      "commit": "f62fb69834780a3794a15656a1121ed51e915c05",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "uipromax",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT",
+      "copyright_holder": "Next Level Builder",
+      "commit": "dc798091282c826f85948d65968ac75492e62b9d",
+      "redistribution": "permitted with attribution"
+    }
+  ],
+  "notes": [
+    "All seven upstreams are MIT or Apache-2.0; redistribution is permitted with attribution.",
+    "ui-ux-pro-max family was installed from npm ui-ux-pro-max-cli@2.15.0, which lags the GitHub repo HEAD recorded here.",
+    "Three skills ship disable-model-invocation: true upstream and are invoked by name only."
+  ],
+  "skills": [
+    {
+      "name": "fixing-accessibility",
+      "directory": "fixing-accessibility",
+      "category": "accessibility",
+      "path": "skills/accessibility/fixing-accessibility",
+      "description": "Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use when adding interactive controls, forms, dialogs, or reviewing WCAG compliance.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "ibelick/skills",
+        "url": "https://github.com/ibelick/skills",
+        "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+        "commit_short": "9cbc21ecaadc",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Julien Thibeaut",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 4718,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "animate",
+      "directory": "animate",
+      "category": "animation",
+      "path": "skills/animation/animate",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right \u2014 should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something,",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 20236,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "animation-vocabulary",
+      "directory": "animation-vocabulary",
+      "category": "animation",
+      "path": "skills/animation/animation-vocabulary",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" \u2192 Pop in; \"the iOS rubber-band scroll\" \u2192 Rubber-banding). Use when the user asks \"what's it called when\u2026\", or describes a motion effect without know",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 13430,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "apple-design",
+      "directory": "apple-design",
+      "category": "animation",
+      "path": "skills/animation/apple-design",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, ",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 22911,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "choreograph",
+      "directory": "choreograph",
+      "category": "animation",
+      "path": "skills/animation/choreograph",
+      "description": "Coordinate several elements that animate together \u2014 decide what moves, in what order, how much they overlap, and what stays still \u2014 so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 25803,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "emil-design-eng",
+      "directory": "emil-design-eng",
+      "category": "animation",
+      "path": "skills/animation/emil-design-eng",
+      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 27918,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "find-animation-opportunities",
+      "directory": "find-animation-opportunities",
+      "category": "animation",
+      "path": "skills/animation/find-animation-opportunities",
+      "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animat",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 9948,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "gestures",
+      "directory": "gestures",
+      "category": "animation",
+      "path": "skills/animation/gestures",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture \u2014 drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm ",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 9558,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "improve-animations",
+      "directory": "improve-animations",
+      "category": "animation",
+      "path": "skills/animation/improve-animations",
+      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code \u2014 it plans improvements, it does not apply them. Use when the user asks to \"imp",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 3,
+      "bytes": 19755,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "interrupt-ui",
+      "directory": "interrupt-ui",
+      "category": "animation",
+      "path": "skills/animation/interrupt-ui",
+      "description": "Make every animation interruptible \u2014 interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are i",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 5103,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "remove-animations",
+      "directory": "remove-animations",
+      "category": "animation",
+      "path": "skills/animation/remove-animations",
+      "description": "Find the animations an interface doesn't need and remove them \u2014 motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose \u2014 then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the a",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 11608,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "review-animations",
+      "directory": "review-animations",
+      "category": "animation",
+      "path": "skills/animation/review-animations",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+      "version": null,
+      "model_invocable": false,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 18698,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "banner-design",
+      "directory": "banner-design",
+      "category": "creative",
+      "path": "skills/creative/banner-design",
+      "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with AI-generated visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist,",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "commit": "dc798091282c826f85948d65968ac75492e62b9d",
+        "commit_short": "dc798091282c",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Next Level Builder",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 13319,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "design-system",
+      "directory": "design-system",
+      "category": "creative",
+      "path": "skills/creative/design-system",
+      "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive\u2192semantic\u2192component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "commit": "dc798091282c826f85948d65968ac75492e62b9d",
+        "commit_short": "dc798091282c",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Next Level Builder",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 27,
+      "bytes": 179018,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "slides",
+      "directory": "slides",
+      "category": "creative",
+      "path": "skills/creative/slides",
+      "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "commit": "dc798091282c826f85948d65968ac75492e62b9d",
+        "commit_short": "dc798091282c",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Next Level Builder",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 6,
+      "bytes": 19304,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "brand",
+      "directory": "brand",
+      "category": "design",
+      "path": "skills/design/brand",
+      "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "commit": "dc798091282c826f85948d65968ac75492e62b9d",
+        "commit_short": "dc798091282c",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Next Level Builder",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 18,
+      "bytes": 88892,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "create-design-md",
+      "directory": "create-design-md",
+      "category": "design",
+      "path": "skills/design/create-design-md",
+      "description": "Create or update a DESIGN.md from an existing product repository or public website. Use when asked to document an interface's design language, reconstruct its visual system, extract design tokens and guidance from current evidence, or give coding agents persistent UI context. Do not modify product s",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "ibelick/skills",
+        "url": "https://github.com/ibelick/skills",
+        "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+        "commit_short": "9cbc21ecaadc",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Julien Thibeaut",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 16208,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "design",
+      "directory": "design",
+      "category": "design",
+      "path": "skills/design/design",
+      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), soci",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "commit": "dc798091282c826f85948d65968ac75492e62b9d",
+        "commit_short": "dc798091282c",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Next Level Builder",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 35,
+      "bytes": 241945,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "design-taste-frontend",
+      "directory": "design-taste-frontend",
+      "category": "design",
+      "path": "skills/design/design-taste-frontend",
+      "description": "tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen, equal edges, real photographs and real product UI (licensed stand-in photographs when the client has none; a ",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Leonxlnx/taste-skill",
+        "url": "https://github.com/Leonxlnx/taste-skill",
+        "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+        "commit_short": "952435f63ace",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Leonxlnx",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "chromium (checker / finish-gate browser verification)",
+          "kind": "path",
+          "probe": [
+            "/opt/pw-browsers/chromium"
+          ],
+          "optional": true
+        }
+      ],
+      "coordinates": null,
+      "files": 1631,
+      "bytes": 36601022,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "high-end-visual-design",
+      "directory": "high-end-visual-design",
+      "category": "design",
+      "path": "skills/design/high-end-visual-design",
+      "description": "Classic style skill, opt-in: it runs only when called by name. A calm, polished look with soft contrast, generous whitespace and spring motion.",
+      "version": null,
+      "model_invocable": false,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Leonxlnx/taste-skill-classics",
+        "url": "https://github.com/Leonxlnx/taste-skill-classics",
+        "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+        "commit_short": "5e08c9383dc4",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Leonxlnx",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 10546,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "minimalist-ui",
+      "directory": "minimalist-ui",
+      "category": "design",
+      "path": "skills/design/minimalist-ui",
+      "description": "Classic style skill, opt-in: it runs only when called by name. Editorial product UI with a warm monochrome palette, typographic contrast and flat bento grids.",
+      "version": null,
+      "model_invocable": false,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Leonxlnx/taste-skill-classics",
+        "url": "https://github.com/Leonxlnx/taste-skill-classics",
+        "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+        "commit_short": "5e08c9383dc4",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Leonxlnx",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 8301,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "fixing-metadata",
+      "directory": "fixing-metadata",
+      "category": "frontend",
+      "path": "skills/frontend/fixing-metadata",
+      "description": "> Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD structured data, and robots directives. Use when adding SEO metadata, fixing social share previews, reviewing Open Graph tags, setting up canonical URLs, or shipp",
+      "version": "1.0.1",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "ibelick/skills",
+        "url": "https://github.com/ibelick/skills",
+        "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+        "commit_short": "9cbc21ecaadc",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Julien Thibeaut",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 4439,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "pinia",
+      "directory": "pinia",
+      "category": "frontend",
+      "path": "skills/frontend/pinia",
+      "description": "Pinia official Vue state management library, type-safe and extensible. Use when defining stores, working with state/getters/actions, or implementing store patterns in Vue apps.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "antfu/skills",
+        "url": "https://github.com/antfu/skills",
+        "commit": "816b8d1a39fb785ebfc3a4f37fa0f3eab759e2eb",
+        "commit_short": "816b8d1a39fb",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Anthony Fu",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 11,
+      "bytes": 33168,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "vite",
+      "directory": "vite",
+      "category": "frontend",
+      "path": "skills/frontend/vite",
+      "description": "Vite build tool configuration, plugin API, SSR, and Vite 8 Rolldown migration. Use when working with Vite projects, vite.config.ts, Vite plugins, or building libraries/SSR apps with Vite.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "antfu/skills",
+        "url": "https://github.com/antfu/skills",
+        "commit": "816b8d1a39fb785ebfc3a4f37fa0f3eab759e2eb",
+        "commit_short": "816b8d1a39fb",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Anthony Fu",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 8,
+      "bytes": 31981,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "vitest",
+      "directory": "vitest",
+      "category": "frontend",
+      "path": "skills/frontend/vitest",
+      "description": "Vitest fast unit testing framework powered by Vite with Jest-compatible API. Use when writing tests, mocking, configuring coverage, or working with test filtering and fixtures.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "antfu/skills",
+        "url": "https://github.com/antfu/skills",
+        "commit": "816b8d1a39fb785ebfc3a4f37fa0f3eab759e2eb",
+        "commit_short": "816b8d1a39fb",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Anthony Fu",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 21,
+      "bytes": 110594,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "vue",
+      "directory": "vue",
+      "category": "frontend",
+      "path": "skills/frontend/vue",
+      "description": "Vue 3 Composition API, script setup macros, reactivity system, and built-in components. Use when writing Vue SFCs, defineProps/defineEmits/defineModel, watchers, or using Transition/Teleport/Suspense/KeepAlive.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "antfu/skills",
+        "url": "https://github.com/antfu/skills",
+        "commit": "816b8d1a39fb785ebfc3a4f37fa0f3eab759e2eb",
+        "commit_short": "816b8d1a39fb",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Anthony Fu",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 5,
+      "bytes": 18703,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "animation-performance",
+      "directory": "animation-performance",
+      "category": "performance",
+      "path": "skills/performance/animation-performance",
+      "description": "Keep web animations inside the frame budget \u2014 animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when ",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 14070,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "fix-layout-shift",
+      "directory": "fix-layout-shift",
+      "category": "performance",
+      "path": "skills/performance/fix-layout-shift",
+      "description": "Find and fix every layout shift in an app \u2014 content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the ",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+        "commit_short": "8660acef2380",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Emil Kowalski",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 29463,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "fixing-motion-performance",
+      "directory": "fixing-motion-performance",
+      "category": "performance",
+      "path": "skills/performance/fixing-motion-performance",
+      "description": "Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use when animations stutter, transitions jank, or reviewing CSS/JS animation performance.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "ibelick/skills",
+        "url": "https://github.com/ibelick/skills",
+        "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+        "commit_short": "9cbc21ecaadc",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Julien Thibeaut",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 5565,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "baseline-ui",
+      "directory": "baseline-ui",
+      "category": "ui-ux",
+      "path": "skills/ui-ux/baseline-ui",
+      "description": "Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "ibelick/skills",
+        "url": "https://github.com/ibelick/skills",
+        "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+        "commit_short": "9cbc21ecaadc",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Julien Thibeaut",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 3419,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false
+      }
+    },
+    {
+      "name": "impeccable",
+      "directory": "impeccable",
+      "category": "ui-ux",
+      "path": "skills/ui-ux/impeccable",
+      "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
+      "version": "4.13.8",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "commit": "f62fb69834780a3794a15656a1121ed51e915c05",
+        "commit_short": "f62fb6983478",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "Apache-2.0",
+        "holder": "Paul Bakaus",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "node (runs scripts/impeccable CLI)",
+          "kind": "exe",
+          "probe": [
+            "node"
+          ]
+        },
+        {
+          "what": "chromium (only for `impeccable live` browser checks)",
+          "kind": "path",
+          "probe": [
+            "/opt/pw-browsers/chromium"
+          ],
+          "optional": true
+        },
+        {
+          "what": "impeccable engine binary, downloaded from GitHub releases on first run",
+          "kind": "note",
+          "probe": [],
+          "optional": true
+        }
+      ],
+      "coordinates": null,
+      "files": 62,
+      "bytes": 2215774,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "improve-ui",
+      "directory": "improve-ui",
+      "category": "ui-ux",
+      "path": "skills/ui-ux/improve-ui",
+      "description": "Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-contained implementation plans for another agent. Strictly read-only on product source. Use when asked to review, refine, improve, or clean up an interface without replacing its identity;",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "ibelick/skills",
+        "url": "https://github.com/ibelick/skills",
+        "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+        "commit_short": "9cbc21ecaadc",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Julien Thibeaut",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 3,
+      "bytes": 9806,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "premium-ui-ux",
+      "directory": "premium-ui-ux",
+      "category": "ui-ux",
+      "path": "skills/ui-ux/premium-ui-ux",
+      "description": "Master orchestration skill for premium interface work. Routes a design task through the right subset of the installed design, anti-slop, accessibility, animation, performance and framework skills, in an order that resolves their conflicts instead of stacking them. Use when asked to design, redesign,",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "(this repository)",
+        "url": "",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "CLAUDE-SKILLS-HUB",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": [
+        "animate",
+        "animation-performance",
+        "animation-vocabulary",
+        "apple-design",
+        "banner-design",
+        "baseline-ui",
+        "brand",
+        "choreograph",
+        "create-design-md",
+        "design",
+        "design-system",
+        "design-taste-frontend",
+        "emil-design-eng",
+        "find-animation-opportunities",
+        "fix-layout-shift",
+        "fixing-accessibility",
+        "fixing-metadata",
+        "fixing-motion-performance",
+        "gestures",
+        "high-end-visual-design",
+        "impeccable",
+        "improve-animations",
+        "improve-ui",
+        "interrupt-ui",
+        "minimalist-ui",
+        "pinia",
+        "remove-animations",
+        "review-animations",
+        "slides",
+        "ui-styling",
+        "ui-ux-pro-max",
+        "vite",
+        "vitest",
+        "vue"
+      ],
+      "files": 3,
+      "bytes": 12218,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "ui-styling",
+      "directory": "ui-styling",
+      "category": "ui-ux",
+      "path": "skills/ui-ux/ui-styling",
+      "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialo",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "commit": "dc798091282c826f85948d65968ac75492e62b9d",
+        "commit_short": "dc798091282c",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Next Level Builder",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 16,
+      "bytes": 170925,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "directory": "ui-ux-pro-max",
+      "category": "ui-ux",
+      "path": "skills/ui-ux/ui-ux-pro-max",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Se",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "commit": "dc798091282c826f85948d65968ac75492e62b9d",
+        "commit_short": "dc798091282c",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Next Level Builder",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "python3 >= 3.9 (runs scripts/search.py)",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ]
+        }
+      ],
+      "coordinates": null,
+      "files": 71,
+      "bytes": 3714486,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true
+      }
+    }
+  ]
+}
