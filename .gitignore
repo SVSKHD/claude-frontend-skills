@@ -1,4 +1,5 @@
-dist/*.zip
-dist/*.tar.gz
+# Build outputs: the ZIPs ship as release assets, not as git blobs, so that
+# `git clone --depth 1` from cloud-setup.sh stays small on every new container.
+dist/
 node_modules/
 .DS_Store
