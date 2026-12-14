@@ -35,8 +35,8 @@ Then restart Claude Code so it re-reads the skill directory.
 | `create-design-md` | MIT | ibelick/skills |
 | `design` | MIT | nextlevelbuilder/ui-ux-pro-max-skill |
 | `design-taste-frontend` | MIT | Leonxlnx/taste-skill |
-| `high-end-visual-design` *(by name only)* | MIT | Leonxlnx/taste-skill-classics |
-| `minimalist-ui` *(by name only)* | MIT | Leonxlnx/taste-skill-classics |
+| `high-end-visual-design` *(user only)* | MIT | Leonxlnx/taste-skill-classics |
+| `minimalist-ui` *(user only)* | MIT | Leonxlnx/taste-skill-classics |
 
 ### `skills/ui-ux/` — 6 skills
 
@@ -63,7 +63,7 @@ Then restart Claude Code so it re-reads the skill directory.
 | `improve-animations` | MIT | emilkowalski/skills |
 | `interrupt-ui` | MIT | emilkowalski/skills |
 | `remove-animations` | MIT | emilkowalski/skills |
-| `review-animations` *(by name only)* | MIT | emilkowalski/skills |
+| `review-animations` *(user only)* | MIT | emilkowalski/skills |
 
 ### `skills/accessibility/` — 1 skills
 
@@ -97,8 +97,9 @@ Then restart Claude Code so it re-reads the skill directory.
 | `design-system` | MIT | nextlevelbuilder/ui-ux-pro-max-skill |
 | `slides` | MIT | nextlevelbuilder/ui-ux-pro-max-skill |
 
-`*(by name only)*` marks skills whose upstream sets `disable-model-invocation: true`.
-Claude will not pick these up on its own — invoke them explicitly by name.
+`*(user only)*` marks skills whose upstream sets `disable-model-invocation: true`. The Skill
+tool **refuses** these, so Claude cannot run them even when told to by name. Run them yourself
+as slash commands: `/review-animations`, `/high-end-visual-design`, `/minimalist-ui`.
 
 ## Scripts
 

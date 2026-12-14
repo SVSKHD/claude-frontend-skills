@@ -97,11 +97,17 @@ When improving an existing app: preserve every feature, route, component and bac
 integration. Improve in place. Never redesign from scratch, and never change behaviour while
 changing appearance. If a visual fix requires a behavioural change, say so and ask first.
 
-## Invoking the opt-in skills
+## The three skills you cannot invoke
 
-Three installed skills set `disable-model-invocation: true` upstream and run only when named
-explicitly: `review-animations`, `high-end-visual-design`, `minimalist-ui`. Invoke them by
-name when the task calls for them; they will not trigger on their own.
+`review-animations`, `high-end-visual-design` and `minimalist-ui` set
+`disable-model-invocation: true` upstream. **You cannot invoke them at all** — not
+automatically, and not by naming them. The Skill tool refuses them outright. They are
+reserved for the user, who runs them as `/review-animations`,
+`/high-end-visual-design` or `/minimalist-ui`.
+
+So when the task calls for one, say so and ask the user to run it; do not reproduce its
+workflow yourself. For motion critique that you *can* run, use `emil-design-eng` for the
+craft bar or `improve-animations` for a codebase-wide audit.
 
 See `references/routing.md` for the full skill inventory this coordinates, and
 `references/conflicts.md` for worked examples of the precedence rules.

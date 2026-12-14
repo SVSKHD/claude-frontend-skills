@@ -81,7 +81,7 @@
   "notes": [
     "All seven upstreams are MIT or Apache-2.0; redistribution is permitted with attribution.",
     "ui-ux-pro-max family was installed from npm ui-ux-pro-max-cli@2.15.0, which lags the GitHub repo HEAD recorded here.",
-    "Three skills ship disable-model-invocation: true upstream and are invoked by name only."
+    "Three skills set disable-model-invocation: true upstream. Verified: the Skill tool refuses them, so Claude cannot invoke them at all; only the user can, as /review-animations, /high-end-visual-design, /minimalist-ui."
   ],
   "skills": [
     {
@@ -114,7 +114,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "animate",
@@ -146,7 +147,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "animation-vocabulary",
@@ -178,7 +180,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "apple-design",
@@ -210,7 +213,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "choreograph",
@@ -242,7 +246,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "emil-design-eng",
@@ -274,7 +279,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "find-animation-opportunities",
@@ -306,7 +312,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "gestures",
@@ -338,7 +345,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "improve-animations",
@@ -370,7 +378,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "interrupt-ui",
@@ -402,7 +411,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "remove-animations",
@@ -434,7 +444,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "review-animations",
@@ -466,7 +477,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "user_only_slash_command"
     },
     {
       "name": "banner-design",
@@ -498,7 +510,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": false
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "design-system",
@@ -530,7 +543,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": false
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "slides",
@@ -562,7 +576,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": false
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "brand",
@@ -594,7 +609,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": false
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "create-design-md",
@@ -626,7 +642,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "design",
@@ -658,7 +675,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": false
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "design-taste-frontend",
@@ -699,7 +717,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "high-end-visual-design",
@@ -731,7 +750,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "user_only_slash_command"
     },
     {
       "name": "minimalist-ui",
@@ -763,7 +783,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "user_only_slash_command"
     },
     {
       "name": "fixing-metadata",
@@ -795,7 +816,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "pinia",
@@ -827,7 +849,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "vite",
@@ -859,7 +882,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "vitest",
@@ -891,7 +915,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "vue",
@@ -923,7 +948,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "animation-performance",
@@ -955,7 +981,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "fix-layout-shift",
@@ -987,7 +1014,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "fixing-motion-performance",
@@ -1019,7 +1047,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "baseline-ui",
@@ -1051,7 +1080,8 @@
         "frontmatter_valid": true,
         "supporting_files": false,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "impeccable",
@@ -1105,7 +1135,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "improve-ui",
@@ -1137,7 +1168,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "premium-ui-ux",
@@ -1204,7 +1236,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": null
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "ui-styling",
@@ -1236,7 +1269,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": false
-      }
+      },
+      "invocation": "auto"
     },
     {
       "name": "ui-ux-pro-max",
@@ -1276,7 +1310,8 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": false
-      }
+      },
+      "invocation": "auto"
     }
   ],
   "integrity": {

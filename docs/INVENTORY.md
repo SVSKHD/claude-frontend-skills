@@ -19,7 +19,7 @@ Result at generation time: **OK=35  WARN=0  FAIL=0**.
 | `improve-animations` | animation | emilkowalski/skills | `8660acef2380` | MIT | auto | — | OK |
 | `interrupt-ui` | animation | emilkowalski/skills | `8660acef2380` | MIT | auto | — | OK |
 | `remove-animations` | animation | emilkowalski/skills | `8660acef2380` | MIT | auto | — | OK |
-| `review-animations` | animation | emilkowalski/skills | `8660acef2380` | MIT | by name | — | OK |
+| `review-animations` | animation | emilkowalski/skills | `8660acef2380` | MIT | user only | — | OK |
 | `banner-design` | creative | nextlevelbuilder/ui-ux-pro-max-skill | `dc798091282c` | MIT | auto | — | OK |
 | `design-system` | creative | nextlevelbuilder/ui-ux-pro-max-skill | `dc798091282c` | MIT | auto | — | OK |
 | `slides` | creative | nextlevelbuilder/ui-ux-pro-max-skill | `dc798091282c` | MIT | auto | — | OK |
@@ -27,8 +27,8 @@ Result at generation time: **OK=35  WARN=0  FAIL=0**.
 | `create-design-md` | design | ibelick/skills | `9cbc21ecaadc` | MIT | auto | — | OK |
 | `design` | design | nextlevelbuilder/ui-ux-pro-max-skill | `dc798091282c` | MIT | auto | — | OK |
 | `design-taste-frontend` | design | Leonxlnx/taste-skill | `952435f63ace` | MIT | auto | chromium | OK |
-| `high-end-visual-design` | design | Leonxlnx/taste-skill-classics | `5e08c9383dc4` | MIT | by name | — | OK |
-| `minimalist-ui` | design | Leonxlnx/taste-skill-classics | `5e08c9383dc4` | MIT | by name | — | OK |
+| `high-end-visual-design` | design | Leonxlnx/taste-skill-classics | `5e08c9383dc4` | MIT | user only | — | OK |
+| `minimalist-ui` | design | Leonxlnx/taste-skill-classics | `5e08c9383dc4` | MIT | user only | — | OK |
 | `fixing-metadata` | frontend | ibelick/skills | `9cbc21ecaadc` | MIT | auto | — | OK |
 | `pinia` | frontend | antfu/skills | `816b8d1a39fb` | MIT | auto | — | OK |
 | `vite` | frontend | antfu/skills | `816b8d1a39fb` | MIT | auto | — | OK |
@@ -62,12 +62,20 @@ The authoritative figure is **34 vendored + 1 authored here = 35**.
 Counted at the directory level, `~/.claude/skills/` currently holds 36 entries:
 the 35 in this hub, plus `session-start-hook` (container-provided).
 
-## Invocation: why three skills look "missing"
+## Invocation: the three user-only skills
 
-`review-animations, high-end-visual-design, minimalist-ui` carry `disable-model-invocation: true` in their upstream
-frontmatter. Claude does not list or auto-select them; they run only when named
-explicitly. **This is correct upstream behaviour, not breakage.** Any count taken
-from Claude's auto-listed skills will be three short of the directory count.
+`review-animations`, `high-end-visual-design` and `minimalist-ui` carry
+`disable-model-invocation: true` in their upstream frontmatter.
+
+**Verified by attempting it:** the Skill tool refuses them outright —
+
+> Skill review-animations cannot be used with Skill tool due to disable-model-invocation.
+> Ask the user to run /review-animations themselves.
+
+So Claude cannot run these three at all, automatically *or* when explicitly told to by name.
+They are reserved for the user as slash commands. This is correct upstream behaviour, not
+breakage, and it means any count taken from Claude's auto-listed skills is three short of the
+directory count.
 
 ## Where the vendored copies came from
 

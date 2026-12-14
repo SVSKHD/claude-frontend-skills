@@ -115,6 +115,6 @@ else:
         print(f"{r['skill']:<32}{r['category']:<15}{r['status']:<8}{'; '.join(r['problems'])[:70]}")
     print(f"\nOK={ok}  WARN={warn}  FAIL={bad}  (of {len(rows)})")
     optin=[s['directory'] for s in man['skills'] if not s['model_invocable']]
-    print(f"\nOpt-in (invoke by name; disable-model-invocation: true upstream): {', '.join(optin)}")
+    print(f"\nUser-only (slash command; Claude cannot invoke these): {', '.join(optin)}")
 sys.exit(1 if bad else 0)
 PY
