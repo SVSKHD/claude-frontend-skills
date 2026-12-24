@@ -1,0 +1,17 @@
+{
+ "_about": "Narration-only respellings for AI Awaaz v2. Captions always keep the normal spelling. 'match' = stems as written in the script (Telugu stems keep their suffix); 'say' = what is sent to the voice. Never add or remove spaces: narration and caption words must stay one-to-one. status: approved = owner has heard and accepted it; pending = awaiting owner approval.",
+ "terms": {
+  "Calcium":      {"match": ["కాల్షియ"], "latin": ["Calcium"], "say": "క్యాల్షియ", "latin_say": "క్యాల్షియం", "status": "pending"},
+  "Magnesium":    {"match": ["మెగ్నీషియ"], "latin": ["Magnesium"], "say": "మ్యాగ్నీషియ", "latin_say": "మ్యాగ్నీషియం", "status": "pending"},
+  "Hard Water":   {"match": ["హార్డ్ వాటర్"], "latin": ["Hard Water"], "say": "హార్డ్ వాటర్", "status": "approved"},
+  "Softener":     {"match": ["సాఫ్టెనర్", "సాఫ్ట్‌నర్", "సాఫ్ట్నర్"], "latin": ["Softener"], "say": "సాఫ్టెనర్", "status": "approved"},
+  "Regeneration": {"match": ["రీజనరేషన్", "రీజెనరేషన్", "రిజెనరేషన్"], "latin": ["Regeneration"], "say": "రీజెనరేషన్", "status": "pending"},
+  "Resin":        {"match": ["రెసిన్", "రెజిన్"], "latin": ["Resin"], "say": "రెజిన్", "status": "pending"},
+  "Sodium":       {"match": ["సోడియ"], "latin": ["Sodium"], "say": "సోడియ", "latin_say": "సోడియం", "status": "pending"},
+  "TDS":          {"match": ["టీడీఎస్", "టిడిఎస్"], "latin": ["TDS"], "say": "టీడీఎస్", "status": "pending"},
+  "RO":           {"match": ["ఆర్ఓ", "ఆర్‌ఓ", "ఆర్వో"], "latin": ["RO"], "say": "ఆర్వో", "status": "pending"},
+  "Sand Filter":  {"match": ["శాండ్ ఫిల్టర్", "సాండ్ ఫిల్టర్", "స్యాండ్ ఫిల్టర్"], "latin": ["Sand Filter"], "say": "స్యాండ్ ఫిల్టర్", "status": "pending"},
+  "Iron Filter":  {"match": ["ఐరన్ ఫిల్టర్"], "latin": ["Iron Filter"], "say": "ఐరన్ ఫిల్టర్", "status": "pending"},
+  "Aquakart":     {"match": ["ఆక్వాకార్ట్", "అక్వాకార్ట్"], "latin": ["Aquakart"], "say": "ఆక్వాకార్ట్", "status": "approved"}
+ }
+}

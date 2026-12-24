@@ -17,7 +17,7 @@ node --test skills/video-production/aquakart-motion-studio/scripts/effect-preset
 
 Restart Claude Code and verify it can invoke `aquakart-motion-studio`.
 For an existing marketplace installation, update the `aqua-design` marketplace
-and the `aqua-design-skills@aqua-design` plugin to v1.1.0, instead of installing
+and the `aqua-design-skills@aqua-design` plugin to v1.1.1, instead of installing
 the same skill directory twice. Restart and verify the listed skills. A clean
 checkout can restore all 46 with `bash scripts/install.sh`. For ephemeral Claude
 Code environments, continue using `scripts/cloud-setup.sh` from the updated hub.
@@ -52,6 +52,16 @@ from the installed module, then implement and visually test the actual renderer
 adapter. Use authorized narration or approved local TTS, and time captions to
 the spoken audio. Request missing assets, report costs/render time, and return
 the draft MP4 plus QA report. Do not schedule or publish.
+
+## Aquakart voices and pronunciation
+
+`voice-sync/narration/` holds the approved AI Awaaz voices (`voices.json`) and the
+Telugu pronunciation dictionary (`pronunciation.json`). `narrate.py` turns script
+text into narration text; captions always keep the original spelling. Entries with
+`"status": "pending"` still need the owner's approval. After a change, run
+`python3 voice-sync/narration/test_narrate.py`, then `scripts/build-plugins.sh`.
+Existing installs keep their old copy unless reinstalled with
+`scripts/install.sh --only voice-sync,video-qa,aquakart-motion-studio --force`.
 
 ## Test scope
 
