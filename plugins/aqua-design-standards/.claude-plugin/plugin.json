@@ -1,12 +1,21 @@
 {
   "name": "aqua-design-standards",
   "displayName": "Aqua Design Standards",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Loads the design review pipeline and conflict precedence into Claude Code and Cowork sessions through a SessionStart hook. Pair with aqua-design-skills.",
-  "author": { "name": "SVSKHD", "url": "https://github.com/SVSKHD" },
+  "author": {
+    "name": "SVSKHD",
+    "url": "https://github.com/SVSKHD"
+  },
   "homepage": "https://github.com/SVSKHD/claude-frontend-skills",
   "repository": "https://github.com/SVSKHD/claude-frontend-skills",
   "license": "MIT",
-  "keywords": ["design", "standards", "claude-code"],
-  "dependencies": ["aqua-design-skills"]
+  "keywords": [
+    "design",
+    "standards",
+    "claude-code"
+  ],
+  "dependencies": [
+    "aqua-design-skills"
+  ]
 }

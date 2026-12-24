@@ -6,7 +6,7 @@ copyright notice and licence text travel with the copy. The full licence text
 for each upstream is in `licenses/`.
 
 The hub's own contribution — `scripts/`, `manifest.json`, the documentation and
-the `premium-ui-ux` skill — is MIT licensed; see `LICENSE`.
+the `premium-ui-ux` skill and the original `video-production` skills — is MIT licensed; see `LICENSE`.
 
 ---
 
@@ -83,3 +83,7 @@ own `ui-ux-pro-max-cli` (npm, MIT, v2.15.0) rather than copied from the GitHub
 repository. The npm release lags the repository HEAD recorded above, so the
 vendored files differ from that commit. This is the upstream's documented
 installation route and the version actually in service.
+
+## Video production upstream integration
+
+The official Remotion Agent Skills are not redistributed here. Install them directly from https://github.com/remotion-dev/skills using its documented installer. Review the Remotion runtime license independently before rendering commercially. The original effect evaluators and scene recipes in this hub are MIT-licensed.

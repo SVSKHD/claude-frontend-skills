@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "aqua-design",
-  "description": "Aqua design skills: 35 pinned UI/UX, anti-slop, motion, accessibility, performance and frontend skills, orchestrated by premium-ui-ux.",
-  "version": "1.0.0",
+  "description": "Aqua Design Skills: 46 frontend, design, animation and video-production skills.",
+  "version": "1.1.0",
   "owner": {
     "name": "SVSKHD",
     "url": "https://github.com/SVSKHD"
@@ -11,16 +11,30 @@
     {
       "name": "aqua-design-skills",
       "source": "./plugins/aqua-design-skills",
-      "description": "All 35 design skills (design, UI/UX, animation, accessibility, performance, frontend, creative), with premium-ui-ux as the orchestration skill. Works in chat, Cowork and Claude Code.",
+      "description": "46 design and video-production skills, orchestrated by premium-ui-ux for frontends and aquakart-motion-studio for videos.",
       "category": "design",
-      "tags": ["design", "ui-ux", "animation", "accessibility", "performance", "frontend", "anti-slop"]
+      "tags": [
+        "design",
+        "ui-ux",
+        "animation",
+        "accessibility",
+        "performance",
+        "frontend",
+        "anti-slop",
+        "video-production",
+        "motion-graphics"
+      ]
     },
     {
       "name": "aqua-design-standards",
       "source": "./plugins/aqua-design-standards",
       "description": "Claude Code and Cowork only: loads the hub's design standards (review pipeline and conflict precedence) into each session through a SessionStart hook. Chat ignores hooks, so this plugin does nothing there.",
       "category": "design",
-      "tags": ["design", "standards", "claude-code"]
+      "tags": [
+        "design",
+        "standards",
+        "claude-code"
+      ]
     }
   ]
 }

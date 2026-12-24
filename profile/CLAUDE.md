@@ -31,3 +31,12 @@ Measure contrast on translucent surfaces against the actual composited backgroun
 When auditing or improving an existing app, preserve all existing features, routes,
 functionality, components and backend integrations. Improve in place; never redesign
 from scratch, and never change behaviour while changing appearance.
+
+## Video production
+For reels, product explainers and social promos use `aquakart-motion-studio`, not the
+frontend orchestration skill. Start with approved brand/product assets and factual
+storyboard, use deterministic frame-based animation and narration-timed captions,
+then verify the original Aquakart logo across the full composition and inspect the
+rendered video. Preserve the existing renderer when feasible. No paid providers,
+unapproved voice cloning or publishing by default. Ask for missing original
+assets or approvals. Prefer CPU-compatible workflows and verified licenses.
