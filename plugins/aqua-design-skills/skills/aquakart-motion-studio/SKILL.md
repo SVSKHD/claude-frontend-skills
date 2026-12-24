@@ -5,6 +5,9 @@ description: Plan, create, review and render original premium short-form product
 # Aquakart Motion Studio
 Use this as the video orchestration entry point, not the frontend premium-ui-ux skill.
 
+## Mandatory standards
+For every Aquakart reel read `aquakart-reel-style/references/production-standards.md` before the storyboard, and `references/platform-seo.md` there before writing titles or captions. Their gates (`aquakart-reel-style/template/gates.py`) must pass before a draft is shown. If anything below differs, the standards win.
+
 ## Pipeline
 1. Audit existing footage, product assets, source/renderer, output spec and rights; preserve validated working features. Do not invent product details.
 2. Gather the original Aquakart logo and actual product imagery from the approved brand asset source (existing Aquakart MCP if available). Do not redraw a logo or guess product appearance.
@@ -15,7 +18,7 @@ Use this as the video orchestration entry point, not the frontend premium-ui-ux 
 7. Apply aquakart-brand as a separate persistent overlay after scene transitions. Run video-qa and render a draft MP4 and contact sheet. Report all actual tests and costs. Stop at draft/approval unless the user explicitly authorizes publishing.
 
 ## Design requirements
-9:16 1080×1920, 30 fps default, duration 30–45 s unless brief differs. Strong visual hook within 1.5 s, paced explanatory beats, variable framing, contrasting palettes with consistent brand accents. Clear hierarchy; captions never obscure diagrams. No synthetic claim about safety, savings, performance or the product. Keep original assets and reference provenance; no reproduction of another creator's layout or art. A single run must use no paid APIs without approval.
+9:16 1080×1920, 30 fps default, duration 28–32 s unless brief differs. The problem is visible in the first frame and the hook is complete within 2 s, paced explanatory beats, variable framing, contrasting palettes with consistent brand accents. Clear hierarchy; captions never obscure diagrams. No synthetic claim about safety, savings, performance or the product. Keep original assets and reference provenance; no reproduction of another creator's layout or art. A single run must use no paid APIs without approval.
 
 ## Local reusable presets
 Use the ES module as pure frame-based parameter evaluators: import { sampleEffect, effectIds, staggerProgress } from './scripts/effect-presets.mjs'; call sampleEffect(effectId, progress, options) with progress normalized from frame/duration. Returned style and data values are adapter inputs; map data fields (e.g. pathProgress, particleProgress, countProgress) to your own renderer's actual elements. Do not assume every effect fits every scene. Recipes are composition instructions, not complete templates. See [implementation guide](references/IMPLEMENTATION.md).

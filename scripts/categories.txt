@@ -50,6 +50,7 @@ ui-ux:ui-ux-pro-max
 video-production:animated-infographics
 video-production:aquakart-brand
 video-production:aquakart-motion-studio
+video-production:aquakart-reel-style
 video-production:kinetic-typography
 video-production:liquid-motion
 video-production:motion-direction
