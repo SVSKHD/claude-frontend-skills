@@ -26,7 +26,7 @@ session runs in — so they need the paste below.
 5. In the new session, confirm:
 
    ```bash
-   find ~/.claude/skills -maxdepth 2 -name SKILL.md | wc -l    # expect at least 46 after the hub update (other skills may coexist)
+   find ~/.claude/skills -maxdepth 2 -name SKILL.md | wc -l    # expect at least 60 after the hub update (other skills may coexist)
    ```
 
 ## Network requirements

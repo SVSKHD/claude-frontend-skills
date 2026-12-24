@@ -62,6 +62,10 @@ try_add "https://github.com/ibelick/skills" --full-depth \
 try_add "https://github.com/antfu/skills" \
   --skill pinia --skill vite --skill vitest --skill vue
 
+# Jakeschincariol/instagram-agent-skill  @ d03c56bb598b  (MIT, (c) Jake Schincariol)
+try_add "https://github.com/Jakeschincariol/instagram-agent-skill" \
+  --skill ig-audit --skill ig-caption --skill ig-carousel --skill ig-comment --skill ig-dm --skill ig-human --skill ig-plan --skill ig-profile --skill ig-reel --skill ig-reply --skill ig-repurpose --skill ig-story --skill ig-viral
+
 # UI/UX Pro Max ships its own CLI, which installs 7 skills plus its Python
 # search data. (nextlevelbuilder/ui-ux-pro-max-skill @ dc798091282c, MIT, (c) Next Level Builder)
 if npm i -g ui-ux-pro-max-cli >/dev/null 2>&1; then

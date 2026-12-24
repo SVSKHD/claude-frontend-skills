@@ -116,7 +116,7 @@ Beyond file presence:
 
 ## Video-production extension — 2026-12-24
 
-The original 35-skill inventory above is historical. The current hub count is 46 (35 existing + 11 local video skills). The 11 additions are:
+The original 35-skill inventory above is historical. That release brought the hub to 46 (35 existing + 11 local video skills). The 11 additions are:
 
 - `animated-infographics` — local / MIT / model-invocable
 - `aquakart-brand` — local / MIT / model-invocable
@@ -131,3 +131,12 @@ The original 35-skill inventory above is historical. The current hub count is 46
 - `voice-sync` — local / MIT / model-invocable
 
 Run `bash scripts/verify.sh --hub --category video-production` for the new subset; run the full verifier in a clean cloned checkout. The official Remotion skills are installed separately and not counted in the hub.
+
+## Instagram extension — 2026-12-24
+
+The hub count is now 60. The `instagram` category adds 14:
+
+- 13 `ig-*` skills from `Jakeschincariol/instagram-agent-skill` at `d03c56bb598b`, MIT, unmodified (compared by directory diff)
+- `instagram-brands` — local / MIT / model-invocable
+
+Run `bash scripts/verify.sh --hub --category instagram` for this subset.

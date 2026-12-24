@@ -1,6 +1,6 @@
 # claude-frontend-skills
 
-A pinned, verified collection of **46 UI/UX, frontend and video-production skills** for Claude Code,
+A pinned, verified collection of **60 UI/UX, frontend, video-production and Instagram skills** for Claude Code,
 with an idempotent installer so a fresh cloud session can restore them in one step.
 
 Generated 2026-12-14T13:36:37+00:00.
@@ -29,7 +29,7 @@ What works on which surface, the upload-ZIP fallback and the limits are in `docs
 git clone https://github.com/SVSKHD/claude-frontend-skills
 cd claude-frontend-skills
 ./scripts/install.sh          # into ~/.claude/skills
-./scripts/verify.sh           # confirm all 46 land correctly
+./scripts/verify.sh           # confirm all 60 land correctly
 ```
 
 Then restart Claude Code so it re-reads the skill directory.
@@ -128,6 +128,29 @@ as slash commands: `/review-animations`, `/high-end-visual-design`, `/minimalist
 | `voice-sync` | Synchronize Telugu or English narration, visual beats and word-level captions; prepare audio assets without unauthorized paid generation. |
 
 See [Video production setup](docs/VIDEO-PRODUCTION.md) for clean install, direct upstream Remotion skill installation, effect presets, and testing.
+
+### `skills/instagram/` — 14 skills
+
+All MIT. These write drafts; none of them posts to Instagram.
+
+| Skill | Upstream | Purpose |
+| --- | --- | --- |
+| `ig-audit` | Jakeschincariol/instagram-agent-skill | Post-mortem on what the user has already posted - which reels actually worked, why, and what to stop making. |
+| `ig-caption` | Jakeschincariol/instagram-agent-skill | Write the Instagram caption - the line that survives the "... more" cut, the body, the single ask, the search terms and the three hashtags - and lint it before it goes out. |
+| `ig-carousel` | Jakeschincariol/instagram-agent-skill | Build an Instagram carousel - the cover that earns the swipe, slide-by-slide copy, and the 1080x1350 files to upload. |
+| `ig-comment` | Jakeschincariol/instagram-agent-skill | Write comments on other people's Instagram posts and reels that read as a person with an opinion, not a bot. |
+| `ig-dm` | Jakeschincariol/instagram-agent-skill | Write Instagram DMs that get replies - the keyword delivery, the first message to someone who engaged, the collab pitch, and the two follow-ups. |
+| `ig-human` | Jakeschincariol/instagram-agent-skill | Strip the machine fingerprint out of any draft - em dashes, AI slop words, invisible watermark characters - and score it against a five-check detection panel before it goes out. |
+| `ig-plan` | Jakeschincariol/instagram-agent-skill | Build the week on Instagram - what to post, which format, when, and who to engage with. |
+| `ig-profile` | Jakeschincariol/instagram-agent-skill | Score an Instagram profile out of 100 against a 12-part rubric and rewrite the parts that lose points - name field, bio, link, highlights, pinned three, grid. |
+| `ig-reel` | Jakeschincariol/instagram-agent-skill | Write an Instagram Reel from a raw idea - hook options off 26 formulas, the spoken script, the on-screen text, and a timed beat sheet - in the user's own voice and scored before they shoot it. |
+| `ig-reply` | Jakeschincariol/instagram-agent-skill | Handle the comments under the user's own reels and posts - draft replies to the ones worth answering, sorted by which ones are. |
+| `ig-repurpose` | Jakeschincariol/instagram-agent-skill | Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog post or client call - into a week of reels and carousels. |
+| `ig-story` | Jakeschincariol/instagram-agent-skill | Write the day's Instagram Stories - the frame-by-frame sequence, which stickers to use where, and the one that moves people into the DMs. |
+| `ig-viral` | Jakeschincariol/instagram-agent-skill | Go and find the reels that are actually working right now in the user's niche, rank them by how far each beat its own account, name the hook formula each one used, and turn that into a swipe file they can shoot from. |
+| `instagram-brands` | (this repository) | Brand profiles for the Instagram Agent plugin (ig-reel, ig-caption, ig-human, ig-audit, ig-plan and the other ig-* skills). Use BEFORE any ig-* skill when working for Aquakart or another managed Instagram account, when switching or adding an Instagram account, or when running ig-* tools on Telugu text. |
+
+See [Instagram skills](docs/INSTAGRAM.md) for multi-account profiles, Telugu text, and using the upstream plugin instead.
 
 ## Scripts
 

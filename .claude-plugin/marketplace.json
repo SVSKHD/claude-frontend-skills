@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "aqua-design",
-  "description": "Aqua Design Skills: 46 frontend, design, animation and video-production skills.",
-  "version": "1.1.1",
+  "description": "Aqua Design Skills: 60 frontend, design, animation, video-production and Instagram skills.",
+  "version": "1.2.0",
   "owner": {
     "name": "SVSKHD",
     "url": "https://github.com/SVSKHD"
@@ -11,7 +11,7 @@
     {
       "name": "aqua-design-skills",
       "source": "./plugins/aqua-design-skills",
-      "description": "46 design and video-production skills, orchestrated by premium-ui-ux for frontends and aquakart-motion-studio for videos.",
+      "description": "60 design, video-production and Instagram skills, orchestrated by premium-ui-ux for frontends, aquakart-motion-studio for videos and instagram-brands for Instagram accounts.",
       "category": "design",
       "tags": [
         "design",
@@ -22,7 +22,8 @@
         "frontend",
         "anti-slop",
         "video-production",
-        "motion-graphics"
+        "motion-graphics",
+        "instagram"
       ]
     },
     {

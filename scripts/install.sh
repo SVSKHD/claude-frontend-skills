@@ -42,6 +42,13 @@ in_list() { # needle, comma-list
   printf '%s' ",$2," | grep -q ",$1,"
 }
 
+# The ig-* skills also ship as the instagram-agent plugin. Where that plugin is
+# installed for this user, skip them so each skill does not appear twice.
+IG_PLUGIN=0
+if [ "$DEST" = "$HOME/.claude/skills" ] && grep -q '"instagram-agent@' "$HOME/.claude/plugins/installed_plugins.json" 2>/dev/null; then
+  IG_PLUGIN=1
+fi
+
 mkdir -p "$DEST"
 inst=0; skip=0; over=0; fail=0
 
@@ -57,6 +64,11 @@ while IFS=: read -r cat name; do
 
   src="$HUB/skills/$cat/$name"
   dst="$DEST/$name"
+
+  if [ "$IG_PLUGIN" = 1 ] && [ "$cat" = instagram ] && [ "${name#ig-}" != "$name" ]; then
+    printf '  %-32s skip   provided by the instagram-agent plugin\n' "$name"
+    skip=$((skip+1)); continue
+  fi
 
   if [ ! -f "$src/SKILL.md" ]; then
     printf '  %-32s FAIL   no SKILL.md in hub\n' "$name"; fail=$((fail+1)); continue

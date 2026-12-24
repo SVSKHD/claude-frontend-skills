@@ -6,7 +6,7 @@ copyright notice and licence text travel with the copy. The full licence text
 for each upstream is in `licenses/`.
 
 The hub's own contribution — `scripts/`, `manifest.json`, the documentation and
-the `premium-ui-ux` skill and the original `video-production` skills — is MIT licensed; see `LICENSE`.
+the `premium-ui-ux` skill the `instagram-brands` skill and the original `video-production` skills — is MIT licensed; see `LICENSE`.
 
 ---
 
@@ -65,6 +65,14 @@ the `premium-ui-ux` skill and the original `video-production` skills — is MIT 
 - Copyright (c) Next Level Builder
 - Vendored at commit: `dc798091282c826f85948d65968ac75492e62b9d`
 - Skills redistributed here (7): `banner-design`, `brand`, `design`, `design-system`, `slides`, `ui-styling`, `ui-ux-pro-max`
+
+## Jakeschincariol/instagram-agent-skill
+
+- Upstream: https://github.com/Jakeschincariol/instagram-agent-skill
+- Licence: **MIT** — full text in `licenses/instagram-agent.LICENSE`
+- Copyright (c) Jake Schincariol
+- Vendored at commit: `d03c56bb598be770c60b201f94237e5d1a4268a6`
+- Skills redistributed here (13, unmodified): `ig-audit`, `ig-caption`, `ig-carousel`, `ig-comment`, `ig-dm`, `ig-human`, `ig-plan`, `ig-profile`, `ig-reel`, `ig-reply`, `ig-repurpose`, `ig-story`, `ig-viral`
 
 ---
 
