@@ -33,3 +33,14 @@ ui-ux:improve-ui
 ui-ux:premium-ui-ux
 ui-ux:ui-styling
 ui-ux:ui-ux-pro-max
+video-production:animated-infographics
+video-production:aquakart-brand
+video-production:aquakart-motion-studio
+video-production:kinetic-typography
+video-production:liquid-motion
+video-production:motion-direction
+video-production:premium-transitions
+video-production:product-cinematography
+video-production:technical-explainer
+video-production:video-qa
+video-production:voice-sync

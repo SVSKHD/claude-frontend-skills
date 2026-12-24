@@ -1,6 +1,6 @@
 # claude-frontend-skills
 
-A pinned, verified collection of **35 UI/UX and frontend skills** for Claude Code,
+A pinned, verified collection of **46 UI/UX, frontend and video-production skills** for Claude Code,
 with an idempotent installer so a fresh cloud session can restore them in one step.
 
 Generated 2026-12-14T13:36:37+00:00.
@@ -29,7 +29,7 @@ What works on which surface, the upload-ZIP fallback and the limits are in `docs
 git clone https://github.com/SVSKHD/claude-frontend-skills
 cd claude-frontend-skills
 ./scripts/install.sh          # into ~/.claude/skills
-./scripts/verify.sh           # confirm all 35 land correctly
+./scripts/verify.sh           # confirm all 46 land correctly
 ```
 
 Then restart Claude Code so it re-reads the skill directory.
@@ -109,6 +109,25 @@ Then restart Claude Code so it re-reads the skill directory.
 `*(user only)*` marks skills whose upstream sets `disable-model-invocation: true`. The Skill
 tool **refuses** these, so Claude cannot run them even when told to by name. Run them yourself
 as slash commands: `/review-animations`, `/high-end-visual-design`, `/minimalist-ui`.
+
+
+### `skills/video-production/` — 11 local skills
+
+| Skill | Purpose |
+| --- | --- |
+| `animated-infographics` | Create accurate animated comparisons, charts, counters, step diagrams, grids and metric callouts for ads and educational videos. |
+| `aquakart-brand` | Apply the original Aquakart logo, verified brand palette and website consistently on every frame of reels and every approved social post. |
+| `aquakart-motion-studio` | Plan, create, review and render original premium short-form product, sales and educational videos for Aquakart. Route video projects through the appropriate motion, caption, brand and QA skills. |
+| `kinetic-typography` | Create readable, timed Telugu and English animated typography, text reveals, stagger, keyword emphasis and karaoke captions for video. |
+| `liquid-motion` | Animate simplified water flow, droplets, ripples, liquid masks, streams and particle motion in educational water treatment reels. |
+| `motion-direction` | Storyboard short-form video with editorial motion graphics, intentional shot composition, pacing, varied layouts and visual continuity. Use for original reels, shorts, product promos and education. |
+| `premium-transitions` | Implement purposeful smooth video transitions including masked wipes, liquid reveals, squash and stretch, momentum cuts and match transitions with frame-based motion. |
+| `product-cinematography` | Create premium short-form product reveals with actual product assets, editorial lighting, parallax, macro crops, comparison and calls to action. |
+| `technical-explainer` | Animate technically accurate cutaways, water treatment diagrams, flow paths, filtration and ion exchange for short educational videos. |
+| `video-qa` | Check rendered short-form video quality, logo coverage, typography, factual claims, duration, resolution, audio and scene continuity before publishing. |
+| `voice-sync` | Synchronize Telugu or English narration, visual beats and word-level captions; prepare audio assets without unauthorized paid generation. |
+
+See [Video production setup](docs/VIDEO-PRODUCTION.md) for clean install, direct upstream Remotion skill installation, effect presets, and testing.
 
 ## Scripts
 

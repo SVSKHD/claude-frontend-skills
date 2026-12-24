@@ -113,3 +113,21 @@ Beyond file presence:
   both a pre-existing hub-owned skill and an unrelated foreign skill.
 - Persistence: `scripts/cloud-setup.sh` run against a clean `HOME` installed all
   35 skills from a hub clone, and `verify.sh` passed 35/35 on the result.
+
+## Video-production extension — 2026-12-24
+
+The original 35-skill inventory above is historical. The current hub count is 46 (35 existing + 11 local video skills). The 11 additions are:
+
+- `animated-infographics` — local / MIT / model-invocable
+- `aquakart-brand` — local / MIT / model-invocable
+- `aquakart-motion-studio` — local / MIT / model-invocable
+- `kinetic-typography` — local / MIT / model-invocable
+- `liquid-motion` — local / MIT / model-invocable
+- `motion-direction` — local / MIT / model-invocable
+- `premium-transitions` — local / MIT / model-invocable
+- `product-cinematography` — local / MIT / model-invocable
+- `technical-explainer` — local / MIT / model-invocable
+- `video-qa` — local / MIT / model-invocable
+- `voice-sync` — local / MIT / model-invocable
+
+Run `bash scripts/verify.sh --hub --category video-production` for the new subset; run the full verifier in a clean cloned checkout. The official Remotion skills are installed separately and not counted in the hub.

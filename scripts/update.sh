@@ -38,6 +38,8 @@ SRCPATH={  # upstream key -> (glob root inside repo)
 }
 bykey={}
 for s in man["skills"]:
+    if s.get("origin") == "local":
+        continue  # authored in this hub; never replace from upstream
     k=next(k for k,u in ups.items() if u["repo"]==s["upstream"]["repo"])
     bykey.setdefault(k,[]).append(s)
 

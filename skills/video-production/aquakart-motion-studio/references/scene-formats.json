@@ -1,0 +1,202 @@
+[
+  {
+    "id": "problem-hook",
+    "purpose": "Concrete symptom / surprising problem",
+    "layout": "Macro subject plus large short hook",
+    "effects": [
+      "word-rise",
+      "focus-reveal",
+      "keyword-pulse"
+    ]
+  },
+  {
+    "id": "editorial-split",
+    "purpose": "Problem vs solution",
+    "layout": "Two aligned visual columns with label",
+    "effects": [
+      "comparison-split",
+      "headline-sweep",
+      "wipe-left"
+    ]
+  },
+  {
+    "id": "receipt-scroll",
+    "purpose": "Cost or maintenance story, verified facts",
+    "layout": "Vertical staggered rows",
+    "effects": [
+      "stacked-grid-cell",
+      "masked-line-rise",
+      "wipe-up"
+    ]
+  },
+  {
+    "id": "fact-card",
+    "purpose": "One factual knowledge tip",
+    "layout": "Large verified fact, surrounding diagram",
+    "effects": [
+      "title-spring",
+      "underline-draw",
+      "wipe-down"
+    ]
+  },
+  {
+    "id": "device-cutaway",
+    "purpose": "Internal device mechanism",
+    "layout": "Cutaway with labeled inlet, outlet and inset",
+    "effects": [
+      "diagram-stroke",
+      "flow-particle",
+      "callout-reveal"
+    ]
+  },
+  {
+    "id": "particle-macro",
+    "purpose": "Microscopic concept",
+    "layout": "Macro inset with labeled particles",
+    "effects": [
+      "push-in",
+      "stream-trace",
+      "callout-reveal"
+    ]
+  },
+  {
+    "id": "process-steps",
+    "purpose": "Sequential technical process",
+    "layout": "Connected steps and animated arrows",
+    "effects": [
+      "diagram-stroke",
+      "card-lift",
+      "stacked-grid-cell"
+    ]
+  },
+  {
+    "id": "service-regen",
+    "purpose": "Softener service vs regeneration",
+    "layout": "Separate modes and clearly marked routes",
+    "effects": [
+      "comparison-split",
+      "stream-trace",
+      "flow-particle"
+    ]
+  },
+  {
+    "id": "layered-media",
+    "purpose": "Filter media layers",
+    "layout": "Cross section with distinct layers",
+    "effects": [
+      "water-rise",
+      "diagram-stroke",
+      "callout-reveal"
+    ]
+  },
+  {
+    "id": "before-after",
+    "purpose": "Supported qualitative comparison",
+    "layout": "Matched framing with two panels",
+    "effects": [
+      "comparison-split",
+      "focus-reveal",
+      "headline-sweep"
+    ]
+  },
+  {
+    "id": "hero-reveal",
+    "purpose": "One approved product",
+    "layout": "Isolated genuine product with soft shadow",
+    "effects": [
+      "iris-open",
+      "push-in",
+      "title-spring"
+    ]
+  },
+  {
+    "id": "feature-spotlight",
+    "purpose": "One or two verified product features",
+    "layout": "Product photo with macro crops",
+    "effects": [
+      "parallax-layer",
+      "callout-reveal",
+      "pan-left"
+    ]
+  },
+  {
+    "id": "size-comparison",
+    "purpose": "Verified product dimensions or capacities",
+    "layout": "Aligned products; proportions labeled",
+    "effects": [
+      "card-lift",
+      "column-grow",
+      "underline-draw"
+    ]
+  },
+  {
+    "id": "myth-fact",
+    "purpose": "Factual myth correction",
+    "layout": "Contrasting short statements and evidence",
+    "effects": [
+      "headline-sweep",
+      "wipe-right",
+      "check-reveal"
+    ]
+  },
+  {
+    "id": "metric-explainer",
+    "purpose": "Verified quantitative context",
+    "layout": "Readable number or scale",
+    "effects": [
+      "count-up",
+      "bar-grow",
+      "ring-progress"
+    ]
+  },
+  {
+    "id": "question-and-answer",
+    "purpose": "Answer one customer question",
+    "layout": "Large question then explanation",
+    "effects": [
+      "masked-line-rise",
+      "card-slide",
+      "focus-reveal"
+    ]
+  },
+  {
+    "id": "droplet-journey",
+    "purpose": "Show water moving through a path",
+    "layout": "Droplet follows diagram toward outcome",
+    "effects": [
+      "droplet-fall",
+      "flow-particle",
+      "ripple-expand"
+    ]
+  },
+  {
+    "id": "clean-layout",
+    "purpose": "Calm, premium editorial story",
+    "layout": "Asymmetric type and subject blocks",
+    "effects": [
+      "stacked-grid-cell",
+      "swoosh-in",
+      "underline-draw"
+    ]
+  },
+  {
+    "id": "benefit-summary",
+    "purpose": "Evidence-based benefit recap",
+    "layout": "Two or three succinct visual callouts",
+    "effects": [
+      "check-reveal",
+      "card-pop",
+      "keyword-pulse"
+    ]
+  },
+  {
+    "id": "brand-cta",
+    "purpose": "One clear action",
+    "layout": "Original brand asset, product and website",
+    "effects": [
+      "focus-reveal",
+      "cta-emphasis",
+      "title-spring"
+    ]
+  }
+]

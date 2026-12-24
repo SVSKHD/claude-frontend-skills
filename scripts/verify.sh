@@ -5,23 +5,25 @@
 #   ./scripts/verify.sh --dest DIR
 #   ./scripts/verify.sh --hub          # verify the hub's own copies
 #   ./scripts/verify.sh --json
+#   ./scripts/verify.sh --category video-production
 #
 # Checks, per skill: SKILL.md exists; frontmatter parses and carries name +
 # description; the yaml name matches the directory (or is a known alias);
 # supporting files present; symlinks resolve; declared dependencies available.
 set -uo pipefail
 HUB="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-DEST="$HOME/.claude/skills"; JSON=0; USEHUB=0
+DEST="$HOME/.claude/skills"; JSON=0; USEHUB=0; CATEGORY=""
 while [ $# -gt 0 ]; do
   case "$1" in
     --dest) DEST="${2:?}"; shift ;;
     --hub)  USEHUB=1 ;;
+    --category) CATEGORY="${2:?--category needs a name}"; shift ;;
     --json) JSON=1 ;;
     -h|--help) sed -n '2,12p' "$0"; exit 0 ;;
     *) echo "unknown option: $1" >&2; exit 2 ;;
   esac; shift
 done
-export HUB DEST JSON USEHUB
+export HUB DEST JSON USEHUB CATEGORY
 python3 - <<'PY'
 import json, os, re, shutil, sys, subprocess
 HUB=os.environ["HUB"]; DEST=os.environ["DEST"]
@@ -44,7 +46,12 @@ def parse_fm(p):
         else: return None, f"unparsable frontmatter line: {line[:60]!r}"
     return out, None
 
-for s in man["skills"]:
+category=os.environ["CATEGORY"]
+selected=[s for s in man["skills"] if not category or s["category"]==category]
+if not selected:
+    sys.exit("unknown or empty category: "+category)
+
+for s in selected:
     d = os.path.join(HUB, s["path"]) if USEHUB else os.path.join(DEST, s["directory"])
     r = dict(skill=s["directory"], category=s["category"], path=d,
              present=False, skill_md=False, frontmatter=False, name_match=False,
@@ -110,11 +117,11 @@ if JSON_OUT:
     print(json.dumps({"target": HUB if USEHUB else DEST, "ok":ok,"warn":warn,"fail":bad,"results":rows}, indent=2))
 else:
     print(f"target: {HUB if USEHUB else DEST}\n")
-    print(f"{'SKILL':<32}{'CAT':<15}{'STATUS':<8}NOTES")
+    print(f"{'SKILL':<32}{'CAT':<20}{'STATUS':<8}NOTES")
     for r in rows:
-        print(f"{r['skill']:<32}{r['category']:<15}{r['status']:<8}{'; '.join(r['problems'])[:70]}")
+        print(f"{r['skill']:<32}{r['category']:<20}{r['status']:<8}{'; '.join(r['problems'])[:70]}")
     print(f"\nOK={ok}  WARN={warn}  FAIL={bad}  (of {len(rows)})")
-    optin=[s['directory'] for s in man['skills'] if not s['model_invocable']]
+    optin=[s['directory'] for s in man['skills'] if not s['model_invocable'] and (not category or s['category']==category)]
     print(f"\nUser-only (slash command; Claude cannot invoke these): {', '.join(optin)}")
 sys.exit(1 if bad else 0)
 PY

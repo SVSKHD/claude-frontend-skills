@@ -3,7 +3,7 @@
 This repository is a Claude plugin marketplace. Add it once and the whole design collection installs as one plugin.
 
 - Marketplace name: `aqua-design` (`.claude-plugin/marketplace.json`)
-- Plugin `aqua-design-skills`: all 35 skills, with `premium-ui-ux` as the orchestration skill
+- Plugin `aqua-design-skills`: all 46 skills, with `premium-ui-ux` for frontend and `aquakart-motion-studio` for video orchestration
 - Plugin `aqua-design-standards`: Claude Code and Cowork only. A `SessionStart` hook loads the design standards from `profile/CLAUDE.md`
 
 ## Install
@@ -40,7 +40,7 @@ The archive holds the plugin folder's contents, with one `.claude-plugin/plugin.
 
 | Capability | Chat (web, desktop, mobile) | Cowork | Claude Code |
 | --- | --- | --- | --- |
-| The 35 skills' instructions | Loads | Loads | Loads |
+| The 46 skills' instructions | Loads | Loads | Loads |
 | `aqua-design-standards` SessionStart hook | Ignored | Loads | Loads |
 | Skills that run bundled Python (`ui-ux-pro-max` search, `design-system`, `brand`, `design`, `ui-styling`, `banner-design`) | Only where code execution is on, and without network | Yes | Yes |
 | Skills that need a real project and browser (`impeccable` detect CLI, `design-taste-frontend` browser gate, `fix-layout-shift`, `interrupt-ui`, `create-design-md` on a repo) | Instructions only; the browser and repo steps can't run | Yes, when the task runs on your computer | Yes |

@@ -3,7 +3,7 @@
   "name": "claude-frontend-skills",
   "generated_at": "2026-12-14T13:36:37+00:00",
   "generated_by": "Claude Code session (verification pass)",
-  "skill_count": 35,
+  "skill_count": 46,
   "categories": {
     "accessibility": 1,
     "animation": 11,
@@ -11,7 +11,8 @@
     "design": 6,
     "frontend": 5,
     "performance": 3,
-    "ui-ux": 6
+    "ui-ux": 6,
+    "video-production": 11
   },
   "upstreams": [
     {
@@ -81,7 +82,9 @@
   "notes": [
     "All seven upstreams are MIT or Apache-2.0; redistribution is permitted with attribution.",
     "ui-ux-pro-max family was installed from npm ui-ux-pro-max-cli@2.15.0, which lags the GitHub repo HEAD recorded here.",
-    "Three skills set disable-model-invocation: true upstream. Verified: the Skill tool refuses them, so Claude cannot invoke them at all; only the user can, as /review-animations, /high-end-visual-design, /minimalist-ui."
+    "Three skills set disable-model-invocation: true upstream. Verified: the Skill tool refuses them, so Claude cannot invoke them at all; only the user can, as /review-animations, /high-end-visual-design, /minimalist-ui.",
+    "11 original video-production skills are authored in this repository. The official Remotion skills are installed directly from upstream and not vendored; runtime licensing must be reviewed separately.",
+    "The original upstream integrity audit remains historical; the local video skill metadata and preset tests are new."
   ],
   "skills": [
     {
@@ -122,7 +125,7 @@
       "directory": "animate",
       "category": "animation",
       "path": "skills/animation/animate",
-      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right \u2014 should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something,",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something,",
       "version": null,
       "model_invocable": true,
       "origin": "upstream",
@@ -155,7 +158,7 @@
       "directory": "animation-vocabulary",
       "category": "animation",
       "path": "skills/animation/animation-vocabulary",
-      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" \u2192 Pop in; \"the iOS rubber-band scroll\" \u2192 Rubber-banding). Use when the user asks \"what's it called when\u2026\", or describes a motion effect without know",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without know",
       "version": null,
       "model_invocable": true,
       "origin": "upstream",
@@ -221,7 +224,7 @@
       "directory": "choreograph",
       "category": "animation",
       "path": "skills/animation/choreograph",
-      "description": "Coordinate several elements that animate together \u2014 decide what moves, in what order, how much they overlap, and what stays still \u2014 so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a",
+      "description": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a",
       "version": null,
       "model_invocable": true,
       "origin": "upstream",
@@ -320,7 +323,7 @@
       "directory": "gestures",
       "category": "animation",
       "path": "skills/animation/gestures",
-      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture \u2014 drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm ",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm ",
       "version": null,
       "model_invocable": true,
       "origin": "upstream",
@@ -353,7 +356,7 @@
       "directory": "improve-animations",
       "category": "animation",
       "path": "skills/animation/improve-animations",
-      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code \u2014 it plans improvements, it does not apply them. Use when the user asks to \"imp",
+      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"imp",
       "version": null,
       "model_invocable": true,
       "origin": "upstream",
@@ -386,7 +389,7 @@
       "directory": "interrupt-ui",
       "category": "animation",
       "path": "skills/animation/interrupt-ui",
-      "description": "Make every animation interruptible \u2014 interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are i",
+      "description": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are i",
       "version": null,
       "model_invocable": true,
       "origin": "upstream",
@@ -419,7 +422,7 @@
       "directory": "remove-animations",
       "category": "animation",
       "path": "skills/animation/remove-animations",
-      "description": "Find the animations an interface doesn't need and remove them \u2014 motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose \u2014 then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the a",
+      "description": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the a",
       "version": null,
       "model_invocable": true,
       "origin": "upstream",
@@ -518,7 +521,7 @@
       "directory": "design-system",
       "category": "creative",
       "path": "skills/creative/design-system",
-      "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive\u2192semantic\u2192component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+      "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
       "version": null,
       "model_invocable": true,
       "origin": "upstream",
@@ -956,7 +959,7 @@
       "directory": "animation-performance",
       "category": "performance",
       "path": "skills/performance/animation-performance",
-      "description": "Keep web animations inside the frame budget \u2014 animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when ",
+      "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when ",
       "version": null,
       "model_invocable": true,
       "origin": "upstream",
@@ -989,7 +992,7 @@
       "directory": "fix-layout-shift",
       "category": "performance",
       "path": "skills/performance/fix-layout-shift",
-      "description": "Find and fix every layout shift in an app \u2014 content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the ",
+      "description": "Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the ",
       "version": null,
       "model_invocable": true,
       "origin": "upstream",
@@ -1312,6 +1315,389 @@
         "upstream_identical": false
       },
       "invocation": "auto"
+    },
+    {
+      "name": "animated-infographics",
+      "directory": "animated-infographics",
+      "category": "video-production",
+      "path": "skills/video-production/animated-infographics",
+      "description": "Create accurate animated comparisons, charts, counters, step diagrams, grids and metric callouts for ads and educational videos.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1011,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "aquakart-brand",
+      "directory": "aquakart-brand",
+      "category": "video-production",
+      "path": "skills/video-production/aquakart-brand",
+      "description": "Apply the original Aquakart logo, verified brand palette and website consistently on every frame of reels and every approved social post.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1191,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "aquakart-motion-studio",
+      "directory": "aquakart-motion-studio",
+      "category": "video-production",
+      "path": "skills/video-production/aquakart-motion-studio",
+      "description": "Plan, create, review and render original premium short-form product, sales and educational videos for Aquakart. Route video projects through the appropriate motion, caption, brand and QA skills.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Node.js for optional preset tests and JavaScript evaluator",
+          "kind": "exe",
+          "probe": [
+            "node"
+          ],
+          "optional": true
+        }
+      ],
+      "coordinates": [
+        "animated-infographics",
+        "aquakart-brand",
+        "kinetic-typography",
+        "liquid-motion",
+        "motion-direction",
+        "premium-transitions",
+        "product-cinematography",
+        "technical-explainer",
+        "video-qa",
+        "voice-sync"
+      ],
+      "files": 5,
+      "bytes": 18528,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "kinetic-typography",
+      "directory": "kinetic-typography",
+      "category": "video-production",
+      "path": "skills/video-production/kinetic-typography",
+      "description": "Create readable, timed Telugu and English animated typography, text reveals, stagger, keyword emphasis and karaoke captions for video.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1429,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "liquid-motion",
+      "directory": "liquid-motion",
+      "category": "video-production",
+      "path": "skills/video-production/liquid-motion",
+      "description": "Animate simplified water flow, droplets, ripples, liquid masks, streams and particle motion in educational water treatment reels.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1095,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "motion-direction",
+      "directory": "motion-direction",
+      "category": "video-production",
+      "path": "skills/video-production/motion-direction",
+      "description": "Storyboard short-form video with editorial motion graphics, intentional shot composition, pacing, varied layouts and visual continuity. Use for original reels, shorts, product promos and education.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1384,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "premium-transitions",
+      "directory": "premium-transitions",
+      "category": "video-production",
+      "path": "skills/video-production/premium-transitions",
+      "description": "Implement purposeful smooth video transitions including masked wipes, liquid reveals, squash and stretch, momentum cuts and match transitions with frame-based motion.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1205,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "product-cinematography",
+      "directory": "product-cinematography",
+      "category": "video-production",
+      "path": "skills/video-production/product-cinematography",
+      "description": "Create premium short-form product reveals with actual product assets, editorial lighting, parallax, macro crops, comparison and calls to action.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1054,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "technical-explainer",
+      "directory": "technical-explainer",
+      "category": "video-production",
+      "path": "skills/video-production/technical-explainer",
+      "description": "Animate technically accurate cutaways, water treatment diagrams, flow paths, filtration and ion exchange for short educational videos.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1332,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "video-qa",
+      "directory": "video-qa",
+      "category": "video-production",
+      "path": "skills/video-production/video-qa",
+      "description": "Check rendered short-form video quality, logo coverage, typography, factual claims, duration, resolution, audio and scene continuity before publishing.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1418,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "voice-sync",
+      "directory": "voice-sync",
+      "category": "video-production",
+      "path": "skills/video-production/voice-sync",
+      "description": "Synchronize Telugu or English narration, visual beats and word-level captions; prepare audio assets without unauthorized paid generation.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1228,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
     }
   ],
   "integrity": {
@@ -1329,5 +1715,13 @@
     ],
     "differs_reason": "installed via the upstream's own ui-ux-pro-max-cli (npm v2.15.0), which lags the GitHub HEAD recorded here; installed corpus has 22 stacks, HEAD has 23"
   },
-  "repository": "https://github.com/SVSKHD/claude-frontend-skills"
+  "repository": "https://github.com/SVSKHD/claude-frontend-skills",
+  "video_production_extension": {
+    "version": "1.1.0",
+    "date": "2026-12-24",
+    "local_skills": 11,
+    "effect_presets": 50,
+    "scene_formats": 20,
+    "official_remotion_skills": "direct upstream installation only"
+  }
 }
