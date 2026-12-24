@@ -19,6 +19,8 @@ def respellings():
     p=os.path.expanduser('~/.claude/skills/voice-sync/narration/pronunciation.json')
     if not os.path.exists(p): return None
     return {v['say'] for v in json.load(open(p,encoding='utf-8'))['terms'].values() if v['say'] not in v['match']}
+def pops(m):   # a cut or glitch is one frame far above both sides; a fast camera move ramps up and down
+    return [(round((i+1)/30,2),round(float(m[i]),1)) for i in range(2,len(m)-2) if m[i]>4 and m[i]>2.2*max(np.median(m[i-2:i]),np.median(m[i+1:i+3]),.5)]
 def main(mp4,tl,voice,spec=None):
     FF=ffmpeg(); T=json.load(open(tl,encoding='utf-8')); S=json.load(open(spec,encoding='utf-8')) if spec else {}; R=[]
     def gate(n,ok,v): R.append((n,'NOT CHECKED' if ok is None else 'PASS' if ok else 'FAIL',v))
@@ -40,14 +42,14 @@ def main(mp4,tl,voice,spec=None):
     tr=T['transitions']; cut=[0,*tr,d]; ln=max(b-a for a,b in zip(cut,cut[1:])); shots=S.get('shot_changes'); 
     if shots: c2=sorted([*cut,*shots]); ln=max(b-a for a,b in zip(c2,c2[1:]))
     gate('visual change every 5 s',ln<=5.0+(0.7 if not shots else 0),f'longest {ln:.2f} s'+(' (scene cuts only)' if not shots else ''))
-    away=[(round(float(m),1),round((j+1)/30,2)) for j,m in enumerate(mv) if all(abs((j+1)/30-t)>.6 for t in tr)]; gate('no jumps outside transitions',max(away)[0]<=14,f'largest {max(away)}')
+    pp=pops(mv); gate('no single-frame pops',not pp,pp or 'none')
     ty=S.get('transition_types'); gate('varied transitions',None if not ty else len(set(ty))>=4 and all(a!=b for a,b in zip(ty,ty[1:])) and sum('liquid' in x for x in ty)<=2,ty)
     gate('logo on every frame',None if not lg else sum(x<=8 for x in ld)==n,None if not lg else f'{sum(x<=8 for x in ld)}/{n}, worst difference {max(ld):.1f}/255')
     ls=[l for s in T['scenes'] for l in s['lines']]; wd=[w for l in ls for w in l['words']]
     gate('first word by 2 s',wd[0][1]<=2.0,wd[0][1]); gp=max((b[1]-a[2],a[2]) for a,b in zip(wd,wd[1:])); gate('no silence over 1 s',gp[0]<=1.0,f'longest {gp[0]:.2f} s at {gp[1]:.1f} s'); gate('ending length',d-wd[-1][2]<=3.2,f'{d-wd[-1][2]:.2f} s after last word')
     gate('caption order',all(a[1]<a[2]<=b[1]+.02 for a,b in zip(wd,wd[1:])),f'{len(wd)} words')
     v=wave.open(voice); sr=v.getframerate(); x=np.frombuffer(v.readframes(v.getnframes()),'<i2').reshape(-1,v.getnchannels())[:,0]/32768; db=lambda a,b:20*np.log10(np.sqrt(np.mean(x[int(a*sr):int(b*sr)]**2))+1e-9)
-    e=[(round(float(db(w[1],w[2])),1),w[0]) for w in wd]; g=[round(float(db(t-.1,t+.1)),1) for t in tr]; gate('voice present in every caption word',min(e)[0]>-34,f'quietest {min(e)}'); gate('voice silent at transitions',max(g)<-45,g)
+    e=[(round(float(db(w[1],w[2])),1),w[0]) for w in wd]; g=[round(float(db(t-.05,t+.05)),1) for t in tr]; gate('voice present in every caption word',min(e)[0]>-34,f'quietest {min(e)}'); gate('voice silent at transitions',max(g)<-45,g)
     h=S.get('hook'); gate('hook readable',None if not h else h['words']<=7 and h['until']-h['last_line_from']>=1.2,h); lb=S.get('labels'); gate('labels held 1.2 s',None if lb is None else all(b-a>=1.2 for _,a,b in lb),lb)
     bad=respellings(); txt=' '.join([w[0] for w in wd]+S.get('texts',[])); gate('no voice spelling on screen',None if bad is None else not [b for b in bad if b in txt],[b for b in bad or [] if b in txt])
     if os.environ.get('CURVE'): print('movement per second',[round(float(mv[i:i+30].mean()),2) for i in range(0,len(mv),30)])

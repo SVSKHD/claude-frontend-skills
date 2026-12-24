@@ -34,6 +34,9 @@ Reels stay drafts: never publish, upload or schedule without the owner's explici
 - **Avoid:** subtitle boxes, heavy shadows, bokeh discs, garlands, clip-art, bottom waves, neon glow, stock-looking icons, particles bigger than 3 px.
 - **Living detail:** flames flicker and lean, reflections ripple, droplets swell before they fall, tree lights twinkle out of phase, fine dust drifts. Movement is slow and never loops visibly.
 - **Check the physics:** flames sit on their wicks and are hidden by objects in front; droplets hang from the lip; reflections move with their source.
+- **Check the depth effect:** 2.5D parallax must not bend straight things (glasses, candles, taps). If it does, use a true camera push.
+- **Droplets** show the room inverted inside them; a drop with a warm core reads as a light bulb.
+- **Limescale** is white and crusty with fine grain, not grey gravel.
 
 ## 4. Storytelling and motion direction
 1. Hook: problem inside the viewer's beautiful home. 2. Cause: macro. 3. Reflection: water at home. 4. Mechanism: one idea.
