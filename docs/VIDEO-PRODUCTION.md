@@ -1,6 +1,6 @@
 # Aquakart Motion Studio: Claude Code installation
 
-The hub has 46 skills: the existing 35 and 11 new, original, model-invocable
+The hub has 60 skills, including 11 original, model-invocable
 video-production skills. The existing installer preserves unrelated and already
 installed skills unless you explicitly request replacement.
 
@@ -17,9 +17,9 @@ node --test skills/video-production/aquakart-motion-studio/scripts/effect-preset
 
 Restart Claude Code and verify it can invoke `aquakart-motion-studio`.
 For an existing marketplace installation, update the `aqua-design` marketplace
-and the `aqua-design-skills@aqua-design` plugin to v1.1.1, instead of installing
+and the `aqua-design-skills@aqua-design` plugin to v1.2.0, instead of installing
 the same skill directory twice. Restart and verify the listed skills. A clean
-checkout can restore all 46 with `bash scripts/install.sh`. For ephemeral Claude
+checkout can restore all 60 with `bash scripts/install.sh`. For ephemeral Claude
 Code environments, continue using `scripts/cloud-setup.sh` from the updated hub.
 If the hub is unreachable, the existing third-party fallback cannot restore
 the locally authored skills. Do not silently report them installed in that case.
@@ -35,7 +35,7 @@ npx skills add remotion-dev/skills --skill remotion-best-practices --skill remot
 ```
 
 Review the installer selection and approve only those skills. This is a separate
-installation, not part of the hub's 46. If Remotion is already in the project,
+installation, not part of the hub's 60. If Remotion is already in the project,
 its official docs also describe `npx remotion skills add`. Do not install an
 unapproved runtime, use a paid render/API provider, or claim runtime eligibility
 just because the skills can be installed. Official sources:

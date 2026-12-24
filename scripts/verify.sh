@@ -46,6 +46,13 @@ def parse_fm(p):
         else: return None, f"unparsable frontmatter line: {line[:60]!r}"
     return out, None
 
+# ig-* skills may come from the instagram-agent plugin instead (install.sh skips them then)
+try:
+    reg=json.load(open(os.path.expanduser("~/.claude/plugins/installed_plugins.json")))["plugins"]
+    IG=next(v[0]["installPath"] for k,v in reg.items() if k.startswith("instagram-agent@"))
+except (OSError, KeyError, IndexError, ValueError, StopIteration):
+    IG=None
+
 category=os.environ["CATEGORY"]
 selected=[s for s in man["skills"] if not category or s["category"]==category]
 if not selected:
@@ -53,6 +60,8 @@ if not selected:
 
 for s in selected:
     d = os.path.join(HUB, s["path"]) if USEHUB else os.path.join(DEST, s["directory"])
+    if IG and not USEHUB and not os.path.isdir(d) and DEST==os.path.expanduser("~/.claude/skills") and s["directory"].startswith("ig-"):
+        d = os.path.join(IG, "skills", s["directory"])
     r = dict(skill=s["directory"], category=s["category"], path=d,
              present=False, skill_md=False, frontmatter=False, name_match=False,
              supporting=False, symlinks="n/a", deps=[], status="MISSING", problems=[])

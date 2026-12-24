@@ -3,13 +3,14 @@
   "name": "claude-frontend-skills",
   "generated_at": "2026-12-14T13:36:37+00:00",
   "generated_by": "Claude Code session (verification pass)",
-  "skill_count": 46,
+  "skill_count": 60,
   "categories": {
     "accessibility": 1,
     "animation": 11,
     "creative": 3,
     "design": 6,
     "frontend": 5,
+    "instagram": 14,
     "performance": 3,
     "ui-ux": 6,
     "video-production": 11
@@ -77,10 +78,19 @@
       "copyright_holder": "Next Level Builder",
       "commit": "dc798091282c826f85948d65968ac75492e62b9d",
       "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "instagram-agent",
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "license": "MIT",
+      "copyright_holder": "Jake Schincariol",
+      "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+      "redistribution": "permitted with attribution"
     }
   ],
   "notes": [
-    "All seven upstreams are MIT or Apache-2.0; redistribution is permitted with attribution.",
+    "All eight upstreams are MIT or Apache-2.0; redistribution is permitted with attribution.",
     "ui-ux-pro-max family was installed from npm ui-ux-pro-max-cli@2.15.0, which lags the GitHub repo HEAD recorded here.",
     "Three skills set disable-model-invocation: true upstream. Verified: the Skill tool refuses them, so Claude cannot invoke them at all; only the user can, as /review-animations, /high-end-visual-design, /minimalist-ui.",
     "11 original video-production skills are authored in this repository. The official Remotion skills are installed directly from upstream and not vendored; runtime licensing must be reviewed separately.",
@@ -951,6 +961,513 @@
         "frontmatter_valid": true,
         "supporting_files": true,
         "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-audit",
+      "directory": "ig-audit",
+      "category": "instagram",
+      "path": "skills/instagram/ig-audit",
+      "description": "Post-mortem on what the user has already posted - which reels actually worked, why, and what to stop making. Use when the user pastes their Instagram insights or past posts and asks \"what's working\", \"why did this flop\", \"read my analytics\", \"audit my content\", or wants to know what to do more of.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 4556,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-caption",
+      "directory": "ig-caption",
+      "category": "instagram",
+      "path": "skills/instagram/ig-caption",
+      "description": "Write the Instagram caption - the line that survives the \"... more\" cut, the body, the single ask, the search terms and the three hashtags - and lint it before it goes out. Use when the user says \"write the caption\", \"caption this\", \"what do I put in the description\", has a reel or a carousel ready and needs the text, or asks about hashtags.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "python3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 14322,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-carousel",
+      "directory": "ig-carousel",
+      "category": "instagram",
+      "path": "skills/instagram/ig-carousel",
+      "description": "Build an Instagram carousel - the cover that earns the swipe, slide-by-slide copy, and the 1080x1350 files to upload. Use when the user says \"carousel\", \"slides\", \"swipe post\", \"turn this into a carousel\", or has a list-shaped or step-shaped idea that would die as a single image.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 4090,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-comment",
+      "directory": "ig-comment",
+      "category": "instagram",
+      "path": "skills/instagram/ig-comment",
+      "description": "Write comments on other people's Instagram posts and reels that read as a person with an opinion, not a bot. Use when the user pastes a post or a reel and wants a comment, says \"comment on this\", \"engage with this\", \"what do I say here\", or wants a batch for their daily engagement round.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 4304,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-dm",
+      "directory": "ig-dm",
+      "category": "instagram",
+      "path": "skills/instagram/ig-dm",
+      "description": "Write Instagram DMs that get replies - the keyword delivery, the first message to someone who engaged, the collab pitch, and the two follow-ups. Use when the user says \"DM this person\", \"what do I send them\", \"outreach message\", \"how do I follow up\", \"pitch this brand\", or is reaching out to someone specific.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 4682,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-human",
+      "directory": "ig-human",
+      "category": "instagram",
+      "path": "skills/instagram/ig-human",
+      "description": "Strip the machine fingerprint out of any draft - em dashes, AI slop words, invisible watermark characters - and score it against a five-check detection panel before it goes out. Use whenever text needs to sound human, when the user says humanize, \"does this sound like AI\", \"remove the em dashes\", \"de-slop this\", \"this sounds like ChatGPT\", or before any caption, script, comment, reply or DM is shown to the user.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "python3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 4,
+      "bytes": 46309,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-plan",
+      "directory": "ig-plan",
+      "category": "instagram",
+      "path": "skills/instagram/ig-plan",
+      "description": "Build the week on Instagram - what to post, which format, when, and who to engage with. Use when the user says \"plan my week\", \"what should I post\", \"content calendar\", \"I have nothing to post about\", or wants a posting schedule and an engagement list.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 3916,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-profile",
+      "directory": "ig-profile",
+      "category": "instagram",
+      "path": "skills/instagram/ig-profile",
+      "description": "Score an Instagram profile out of 100 against a 12-part rubric and rewrite the parts that lose points - name field, bio, link, highlights, pinned three, grid. Use when the user says \"optimize my profile\", \"fix my bio\", \"score my Instagram\", \"why don't people follow me\", or pastes their profile and asks how it reads.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 7559,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-reel",
+      "directory": "ig-reel",
+      "category": "instagram",
+      "path": "skills/instagram/ig-reel",
+      "description": "Write an Instagram Reel from a raw idea - hook options off 26 formulas, the spoken script, the on-screen text, and a timed beat sheet - in the user's own voice and scored before they shoot it. Use whenever the user wants a Reel, a short-form video script, a hook, a voiceover, \"make a reel about X\", \"what should I say in this video\", or is about to record and does not have the first line yet.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "python3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 4,
+      "bytes": 45481,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-reply",
+      "directory": "ig-reply",
+      "category": "instagram",
+      "path": "skills/instagram/ig-reply",
+      "description": "Handle the comments under the user's own reels and posts - draft replies to the ones worth answering, sorted by which ones are. Use when the user pastes their comments, says \"reply to these\", \"handle my comments\", \"someone said X on my reel\", or is dealing with a critic, a hater or a lead in the comments.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 3991,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-repurpose",
+      "directory": "ig-repurpose",
+      "category": "instagram",
+      "path": "skills/instagram/ig-repurpose",
+      "description": "Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog post or client call - into a week of reels and carousels. Use when the user says \"repurpose this\", \"turn this into reels\", \"I have a video/podcast/ transcript\", \"cut this up\", or pastes something long and wants it on Instagram.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 3411,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-story",
+      "directory": "ig-story",
+      "category": "instagram",
+      "path": "skills/instagram/ig-story",
+      "description": "Write the day's Instagram Stories - the frame-by-frame sequence, which stickers to use where, and the one that moves people into the DMs. Use when the user says \"stories\", \"what do I post on my story\", \"story sequence\", \"poll idea\", \"I have nothing to story about\", or wants to sell something without making a post about it.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 4369,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "ig-viral",
+      "directory": "ig-viral",
+      "category": "instagram",
+      "path": "skills/instagram/ig-viral",
+      "description": "Go and find the reels that are actually working right now in the user's niche, rank them by how far each beat its own account, name the hook formula each one used, and turn that into a swipe file they can shoot from. Use when the user says \"find viral videos\", \"what's working right now\", \"what are people posting in my niche\", \"reverse engineer this account\", \"build me a swipe file\", \"why is this reel doing numbers\", or asks what to make next and has no evidence to answer with.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "commit_short": "d03c56bb598b",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "python3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 15400,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "instagram-brands",
+      "directory": "instagram-brands",
+      "category": "instagram",
+      "path": "skills/instagram/instagram-brands",
+      "description": "Brand profiles for the Instagram Agent plugin (ig-reel, ig-caption, ig-human, ig-audit, ig-plan and the other ig-* skills). Use BEFORE any ig-* skill when working for Aquakart or another managed Instagram account, when switching or adding an Instagram account, or when running ig-* tools on Telugu text.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "python3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 5,
+      "bytes": 12387,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": null
       },
       "invocation": "auto"
     },
