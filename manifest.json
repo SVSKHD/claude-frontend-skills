@@ -1426,7 +1426,7 @@
         "voice-sync"
       ],
       "files": 5,
-      "bytes": 18528,
+      "bytes": 18668,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -1657,7 +1657,7 @@
       "dependencies": [],
       "coordinates": null,
       "files": 1,
-      "bytes": 1418,
+      "bytes": 1684,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -1689,12 +1689,12 @@
       },
       "dependencies": [],
       "coordinates": null,
-      "files": 1,
-      "bytes": 1228,
+      "files": 5,
+      "bytes": 8669,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
-        "supporting_files": false,
+        "supporting_files": true,
         "upstream_identical": null
       },
       "invocation": "auto"

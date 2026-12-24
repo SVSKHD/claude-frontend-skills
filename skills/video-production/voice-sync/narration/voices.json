@@ -1,0 +1,12 @@
+{
+ "_about": "Approved Aquakart narrators. Voice quality approved by the owner on 2026-12-24. Generate with the AI Awaaz connector's generate_speech.",
+ "default": "female",
+ "voices": {
+  "female": {"name": "Devika", "provider": "AI Awaaz", "voice_id": "AIA-K2B6-78MM-QHZ7", "model": "v2", "language": "auto", "speed": 1, "emotion_tags": "none"},
+  "male":   {"name": "Venkat", "provider": "AI Awaaz", "voice_id": "AIA-GEUJ-AQ4Z-TE7R", "model": "v2", "language": "auto", "speed": 1, "emotion_tags": "none"}
+ },
+ "pauses": "Keep the script's own punctuation and blank lines (… ! ? and paragraph breaks); the approved samples used nothing else.",
+ "takes": 1,
+ "cost": "1 character charged per character of narration (measured)",
+ "word_timestamps": "NOT returned by AI Awaaz. Word-synced captions need a separate aligner; never invent timing."
+}

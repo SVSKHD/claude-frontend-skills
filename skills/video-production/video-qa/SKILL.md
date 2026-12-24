@@ -9,3 +9,4 @@ description: Check rendered short-form video quality, logo coverage, typography,
 - Validate factual/product claims and data; verify captions/transcript timing and pronunciation with human review if needed. Do not claim audio was heard if not inspected.
 - Record renderer, model/provider, asset provenance, costs, CPU runtime, and any fallback. Preserve original project and output a draft, report limitations.
 - Pass criteria: no unresolved blocking visual errors, factual issues, missing rights/brand assets, or unauthorized costs. Never schedule/upload/publish without explicit user authorization.
+- For Aquakart narration, confirm the voice received the output of `voice-sync/narration/narrate.py`, and that no respelling (for example క్యాల్షియం) appears in captions or on-screen text. List any dictionary terms still awaiting owner approval.
