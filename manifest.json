@@ -3,7 +3,7 @@
   "name": "claude-frontend-skills",
   "generated_at": "2026-12-14T13:36:37+00:00",
   "generated_by": "Claude Code session (verification pass)",
-  "skill_count": 60,
+  "skill_count": 61,
   "categories": {
     "accessibility": 1,
     "animation": 11,
@@ -13,7 +13,7 @@
     "instagram": 14,
     "performance": 3,
     "ui-ux": 6,
-    "video-production": 11
+    "video-production": 12
   },
   "upstreams": [
     {
@@ -93,7 +93,7 @@
     "All eight upstreams are MIT or Apache-2.0; redistribution is permitted with attribution.",
     "ui-ux-pro-max family was installed from npm ui-ux-pro-max-cli@2.15.0, which lags the GitHub repo HEAD recorded here.",
     "Three skills set disable-model-invocation: true upstream. Verified: the Skill tool refuses them, so Claude cannot invoke them at all; only the user can, as /review-animations, /high-end-visual-design, /minimalist-ui.",
-    "11 original video-production skills are authored in this repository. The official Remotion skills are installed directly from upstream and not vendored; runtime licensing must be reviewed separately.",
+    "12 original video-production skills are authored in this repository. The official Remotion skills are installed directly from upstream and not vendored; runtime licensing must be reviewed separately.",
     "The original upstream integrity audit remains historical; the local video skill metadata and preset tests are new."
   ],
   "skills": [
@@ -1943,7 +1943,60 @@
         "voice-sync"
       ],
       "files": 5,
-      "bytes": 18668,
+      "bytes": 19056,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "aquakart-reel-style",
+      "directory": "aquakart-reel-style",
+      "category": "video-production",
+      "path": "skills/video-production/aquakart-reel-style",
+      "description": "Aquakart's mandatory luxury reel production standards (28-32 s, problem visible in the first two seconds, cinematic emerald/champagne/ivory look, varied motivated transitions, word-synced Telugu captions with English subtitles, original logo on every frame, approved AI Awaaz narrators with a pronunciation dictionary, retention and QA gates, SEO templates for Instagram, Threads and YouTube). Use with aquakart-motion-studio for softener, sand filter, iron filter, RO purifier and other Aquakart water-treatment reels.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Node.js for optional preset tests and JavaScript evaluator",
+          "kind": "exe",
+          "probe": [
+            "node"
+          ],
+          "optional": true
+        }
+      ],
+      "coordinates": [
+        "animated-infographics",
+        "aquakart-brand",
+        "kinetic-typography",
+        "liquid-motion",
+        "motion-direction",
+        "premium-transitions",
+        "product-cinematography",
+        "technical-explainer",
+        "video-qa",
+        "voice-sync"
+      ],
+      "files": 10,
+      "bytes": 92457,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -2042,7 +2095,7 @@
       "dependencies": [],
       "coordinates": null,
       "files": 1,
-      "bytes": 1384,
+      "bytes": 2004,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -2174,7 +2227,7 @@
       "dependencies": [],
       "coordinates": null,
       "files": 1,
-      "bytes": 1684,
+      "bytes": 2285,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -2207,7 +2260,7 @@
       "dependencies": [],
       "coordinates": null,
       "files": 5,
-      "bytes": 8669,
+      "bytes": 9238,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -2234,9 +2287,9 @@
   },
   "repository": "https://github.com/SVSKHD/claude-frontend-skills",
   "video_production_extension": {
-    "version": "1.1.0",
-    "date": "2026-12-24",
-    "local_skills": 11,
+    "version": "1.2.0",
+    "date": "2026-12-25",
+    "local_skills": 12,
     "effect_presets": 50,
     "scene_formats": 20,
     "official_remotion_skills": "direct upstream installation only"

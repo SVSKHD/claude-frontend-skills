@@ -121,6 +121,7 @@ The original 35-skill inventory above is historical. That release brought the hu
 - `animated-infographics` — local / MIT / model-invocable
 - `aquakart-brand` — local / MIT / model-invocable
 - `aquakart-motion-studio` — local / MIT / model-invocable
+- `aquakart-reel-style` — local / MIT / model-invocable
 - `kinetic-typography` — local / MIT / model-invocable
 - `liquid-motion` — local / MIT / model-invocable
 - `motion-direction` — local / MIT / model-invocable

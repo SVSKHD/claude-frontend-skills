@@ -1,6 +1,6 @@
 # Aquakart Motion Studio: Claude Code installation
 
-The hub has 60 skills, including 11 original, model-invocable
+The hub has 61 skills, including 12 original, model-invocable
 video-production skills. The existing installer preserves unrelated and already
 installed skills unless you explicitly request replacement.
 
@@ -62,6 +62,12 @@ text into narration text; captions always keep the original spelling. Entries wi
 `python3 voice-sync/narration/test_narrate.py`, then `scripts/build-plugins.sh`.
 Existing installs keep their old copy unless reinstalled with
 `scripts/install.sh --only voice-sync,video-qa,aquakart-motion-studio --force`.
+
+## Aquakart production standards
+
+`aquakart-reel-style/references/production-standards.md` is mandatory for every Aquakart reel (hook, retention, luxury look,
+motion, captions, Telugu checks). `references/platform-seo.md` has the Instagram, Threads and YouTube templates.
+`python aquakart-reel-style/template/gates.py reel.mp4 timeline.json voice_only.wav spec.json` checks a finished file; any FAIL blocks the draft.
 
 ## Test scope
 
