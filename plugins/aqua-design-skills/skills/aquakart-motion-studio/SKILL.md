@@ -8,6 +8,9 @@ Use this as the video orchestration entry point, not the frontend premium-ui-ux 
 ## Mandatory standards
 For every Aquakart reel read `aquakart-reel-style/references/production-standards.md` before the storyboard, and `references/platform-seo.md` there before writing titles or captions. Their gates (`aquakart-reel-style/template/gates.py`) must pass before a draft is shown. If anything below differs, the standards win.
 
+## Scheduled Aquakart workflow (required)
+For owner-authorized recurring reels, read `aquakart-reel-style/references/automated-workflow.md` **before** planning. The weekly ig-audit/ig-viral/ig-plan and per-reel instagram-brands, ig-reel, motion-direction, aquakart-brand, voice-sync, ig-caption and video-qa outputs are required, not optional suggestions; product sales also use product-cinematography. Save actual evidence. Generate five hooks and require the selected spoken hook to start by 0.5 s and finish by 2 s with visual and text hooks on frame one. Run `template/prepublish.py` on the final master via the reel-style skill before any authorized MCP upload. Missing evidence, failed or unmeasured checks block publishing. Keep the existing 06:00/12:00 information and 18:00 sales schedule in Claude only. Drafts still require explicit approval to publish; standing authorization for the recurring workflow does not authorize new costs or destinations.
+
 ## Pipeline
 1. Audit existing footage, product assets, source/renderer, output spec and rights; preserve validated working features. Do not invent product details.
 2. Gather the original Aquakart logo and actual product imagery from the approved brand asset source (existing Aquakart MCP if available). Do not redraw a logo or guess product appearance.

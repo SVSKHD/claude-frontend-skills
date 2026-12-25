@@ -1943,7 +1943,7 @@
         "voice-sync"
       ],
       "files": 5,
-      "bytes": 19056,
+      "bytes": 20018,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -1957,7 +1957,7 @@
       "directory": "aquakart-reel-style",
       "category": "video-production",
       "path": "skills/video-production/aquakart-reel-style",
-      "description": "Aquakart's mandatory luxury reel production standards (28-32 s, problem visible in the first two seconds, cinematic emerald/champagne/ivory look, varied motivated transitions, word-synced Telugu captions with English subtitles, original logo on every frame, approved AI Awaaz narrators with a pronunciation dictionary, retention and QA gates, SEO templates for Instagram, Threads and YouTube). Use with aquakart-motion-studio for softener, sand filter, iron filter, RO purifier and other Aquakart water-treatment reels.",
+      "description": "Aquakart's mandatory luxury reel production standards (28-32 s, problem visible in the first two seconds, varied cinematic luxury palettes, varied motivated transitions, word-synced Telugu captions with English subtitles, original logo on every frame, approved AI Awaaz narrators with a pronunciation dictionary, retention and QA gates, SEO templates for Instagram, Threads and YouTube). Use with aquakart-motion-studio for softener, sand filter, iron filter, RO purifier and other Aquakart water-treatment reels.",
       "version": null,
       "model_invocable": true,
       "origin": "local",
@@ -1995,8 +1995,8 @@
         "video-qa",
         "voice-sync"
       ],
-      "files": 10,
-      "bytes": 92457,
+      "files": 13,
+      "bytes": 114824,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -2227,7 +2227,7 @@
       "dependencies": [],
       "coordinates": null,
       "files": 1,
-      "bytes": 2285,
+      "bytes": 2701,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -2287,7 +2287,7 @@
   },
   "repository": "https://github.com/SVSKHD/claude-frontend-skills",
   "video_production_extension": {
-    "version": "1.2.0",
+    "version": "1.4.0",
     "date": "2026-12-25",
     "local_skills": 12,
     "effect_presets": 50,

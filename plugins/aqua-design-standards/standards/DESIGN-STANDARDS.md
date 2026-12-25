@@ -40,3 +40,5 @@ then verify the original Aquakart logo across the full composition and inspect t
 rendered video. Preserve the existing renderer when feasible. No paid providers,
 unapproved voice cloning or publishing by default. Ask for missing original
 assets or approvals. Prefer CPU-compatible workflows and verified licenses.
+
+For owner-authorized recurring Aquakart reels, route through `aquakart-motion-studio` and `aquakart-reel-style/references/automated-workflow.md`. Require the weekly Instagram review/plan and daily hook, production, captions and QA evidence. Run the reel-style `template/prepublish.py` gate before any automatic MCP upload. No new CRM recurring schedules; incomplete runs stop and report the blocker. Do not reinterpret standing scheduling consent as approval of new costs or providers.

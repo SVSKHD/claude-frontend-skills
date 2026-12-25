@@ -1,6 +1,6 @@
 ---
 name: aquakart-reel-style
-description: Aquakart's mandatory luxury reel production standards (28-32 s, problem visible in the first two seconds, cinematic emerald/champagne/ivory look, varied motivated transitions, word-synced Telugu captions with English subtitles, original logo on every frame, approved AI Awaaz narrators with a pronunciation dictionary, retention and QA gates, SEO templates for Instagram, Threads and YouTube). Use with aquakart-motion-studio for softener, sand filter, iron filter, RO purifier and other Aquakart water-treatment reels.
+description: Aquakart's mandatory luxury reel production standards (28-32 s, problem visible in the first two seconds, varied cinematic luxury palettes, varied motivated transitions, word-synced Telugu captions with English subtitles, original logo on every frame, approved AI Awaaz narrators with a pronunciation dictionary, retention and QA gates, SEO templates for Instagram, Threads and YouTube). Use with aquakart-motion-studio for softener, sand filter, iron filter, RO purifier and other Aquakart water-treatment reels.
 ---
 # Aquakart reel style
 
@@ -9,12 +9,13 @@ Every Aquakart reel, on any topic, must follow [references/production-standards.
 luxury look, storytelling and motion direction, transitions, captions, Telugu pronunciation and sync checks.
 Every reel also ships with draft texts from [references/platform-seo.md](references/platform-seo.md) for Instagram, Threads and YouTube.
 Before sending a draft run `python template/gates.py reel.mp4 timeline.json voice_only.wav spec.json`; any FAIL blocks the draft.
+For owner-authorized scheduled publishing, also follow [references/automated-workflow.md](references/automated-workflow.md). Run `python3 template/prepublish.py /path/to/run/run.json` immediately before MCP upload. Any missing required skill evidence, incomplete spoken hook, failed/unmeasured gate or unresolved rights/pronunciation blocks automatic publishing.
 Where the sections below differ from the standards, **the standards win**. The sections below keep the voice rules, the product facts and
 the editorial diagram kit (from the "Hard water & hair" reel, Dec 2026), which is for diagram scenes inside a reel.
 
 Use this as the house style when aquakart-motion-studio plans an Aquakart reel. It sets the look,
 voice, timing and QA. Technical content still goes through technical-explainer for each product.
-Draft only: never publish, upload or schedule without explicit approval.
+Draft by default: never publish, upload or schedule without explicit owner authorization. A separately authorized recurring job may use auto_now only after the mandatory prepublish check and live MCP permission checks.
 
 ## Output spec
 1080×1920, 30 fps, H.264 High yuv420p + AAC 48 kHz, 28–32 s, `-movflags +faststart`.
