@@ -15,6 +15,7 @@ mkdir -p "$S" "$HOME/.claude/agents"
 #   HUB_REPO="https://github.com/SVSKHD/claude-frontend-skills"
 HUB_REPO="${HUB_REPO:-https://github.com/SVSKHD/claude-frontend-skills}"
 HUB_REF="${HUB_REF:-main}"
+HUB_PROFILE="${HUB_PROFILE:-legacy}"
 
 log() { printf '[skills] %s\n' "$*"; }
 
@@ -25,7 +26,13 @@ if [ -n "$HUB_REPO" ]; then
      || git clone --depth 1 -q "$HUB_REPO" "$T/hub" 2>/dev/null; then
     log "hub cloned at $(git -C "$T/hub" rev-parse --short HEAD)"
     if [ -x "$T/hub/scripts/install.sh" ]; then
-      bash "$T/hub/scripts/install.sh" --dest "$S" && HUB_OK=1
+      if [ -f "$T/hub/scripts/profiles.json" ]; then
+        bash "$T/hub/scripts/install.sh" --dest "$S" --profile "$HUB_PROFILE" && HUB_OK=1
+      elif [ "$HUB_PROFILE" = legacy ]; then
+        bash "$T/hub/scripts/install.sh" --dest "$S" && HUB_OK=1
+      else
+        log "selected hub ref has no profiles"
+      fi
     fi
     # Restore the user-level design standards that live alongside the skills.
     [ -f "$T/hub/profile/CLAUDE.md" ] && cp "$T/hub/profile/CLAUDE.md" "$HOME/.claude/CLAUDE.md"
@@ -36,6 +43,10 @@ if [ -n "$HUB_REPO" ]; then
 fi
 
 # ── 2. Fallback: install straight from the upstream repositories ─────────────
+if [ "${HUB_OK:-0}" != "1" ] && [ "$HUB_PROFILE" != legacy ]; then
+  log "ERROR: selected profile unavailable; refusing unrelated upstream fallback"
+  exit 1
+fi
 if [ "${HUB_OK:-0}" != "1" ]; then
 A="npx -y skills@latest add"
 F="--agent claude-code --global --copy -y -q"

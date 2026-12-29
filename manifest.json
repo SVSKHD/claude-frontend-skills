@@ -1,19 +1,22 @@
 {
   "schema_version": "1.0",
   "name": "claude-frontend-skills",
-  "generated_at": "2026-12-14T13:36:37+00:00",
-  "generated_by": "Claude Code session (verification pass)",
-  "skill_count": 61,
+  "generated_at": "2026-12-29T15:18:48.392790+00:00",
+  "generated_by": "Content growth extension (pinned upstream payloads)",
+  "skill_count": 83,
   "categories": {
     "accessibility": 1,
     "animation": 11,
+    "content-growth": 9,
     "creative": 3,
     "design": 6,
     "frontend": 5,
     "instagram": 14,
     "performance": 3,
+    "seo": 2,
     "ui-ux": 6,
-    "video-production": 12
+    "video-production": 12,
+    "youtube": 11
   },
   "upstreams": [
     {
@@ -87,6 +90,60 @@
       "copyright_holder": "Jake Schincariol",
       "commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
       "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "youtube-agent",
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "license": "MIT",
+      "copyright_holder": "Jake Schincariol",
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "ootto-virality",
+      "repo": "Ootto-AI/claude-virality-skill",
+      "url": "https://github.com/Ootto-AI/claude-virality-skill",
+      "license": "MIT",
+      "copyright_holder": "Ootto",
+      "commit": "542ed54b2c3684597157d8d91b79d3ae7ec2e137",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "claude-outliers",
+      "repo": "chris-jk/claude-outliers",
+      "url": "https://github.com/chris-jk/claude-outliers",
+      "license": "MIT",
+      "copyright_holder": "Chris James",
+      "commit": "6ab4941449aece56b7266e93b5bf22123ec28fcd",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "viral-reel-playbook",
+      "repo": "s77sh/viral-reel-playbook",
+      "url": "https://github.com/s77sh/viral-reel-playbook",
+      "license": "MIT",
+      "copyright_holder": "Saeed Shahriar",
+      "commit": "9f67857d5939b5b9c704e1b077698155c6a2d360",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "johann-skills",
+      "repo": "jsath/claude-skills",
+      "url": "https://github.com/jsath/claude-skills",
+      "license": "MIT",
+      "copyright_holder": "johannships",
+      "commit": "df90df6e04e65110b9b6e7a3445fde91660bc8df",
+      "redistribution": "permitted with attribution"
+    },
+    {
+      "key": "marketingskills",
+      "repo": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT",
+      "copyright_holder": "Corey Haines",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "redistribution": "permitted with attribution"
     }
   ],
   "notes": [
@@ -94,7 +151,9 @@
     "ui-ux-pro-max family was installed from npm ui-ux-pro-max-cli@2.15.0, which lags the GitHub repo HEAD recorded here.",
     "Three skills set disable-model-invocation: true upstream. Verified: the Skill tool refuses them, so Claude cannot invoke them at all; only the user can, as /review-animations, /high-end-visual-design, /minimalist-ui.",
     "12 original video-production skills are authored in this repository. The official Remotion skills are installed directly from upstream and not vendored; runtime licensing must be reviewed separately.",
-    "The original upstream integrity audit remains historical; the local video skill metadata and preset tests are new."
+    "The original upstream integrity audit remains historical; the local video skill metadata and preset tests are new.",
+    "New content-growth, YouTube and SEO skills are pinned to reviewed commits. Adapted files are marked in NOTICE.md and updater must not overwrite pinned-review payloads.",
+    "The integrity section is the historical initial audit; content_growth_extension records the additional payloads."
   ],
   "skills": [
     {
@@ -492,6 +551,347 @@
         "upstream_identical": true
       },
       "invocation": "user_only_slash_command"
+    },
+    {
+      "name": "ab-testing",
+      "directory": "ab-testing",
+      "category": "content-growth",
+      "path": "skills/content-growth/ab-testing",
+      "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level conversion fixes, see cro.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "coreyhaines31/marketingskills",
+        "url": "https://github.com/coreyhaines31/marketingskills",
+        "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+        "commit_short": "47035bbd89c1",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Corey Haines",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 4,
+      "bytes": 38010,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "content-growth-engine",
+      "directory": "content-growth-engine",
+      "category": "content-growth",
+      "path": "skills/content-growth/content-growth-engine",
+      "description": "Run evidence-led competitor content research, social SEO, platform-specific title and cover optimization, festival/event/viral opportunity discovery, and published-content auto-update workflows for Aquakart, Motiondozze, or other configured brands. Use for competitor audits, keyword research, pre-publish checks, post-by-post metadata revisions, backlog optimization, analytics feedback, and integrating existing content and auto-update agents in Spasta Studio/Aureon.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Python 3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 6,
+      "bytes": 30227,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "content-strategy",
+      "directory": "content-strategy",
+      "category": "content-growth",
+      "path": "skills/content-growth/content-strategy",
+      "description": "When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For writing pieces, see copywriting. For SEO audits, see seo-audit. For social content, see social.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "coreyhaines31/marketingskills",
+        "url": "https://github.com/coreyhaines31/marketingskills",
+        "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+        "commit_short": "47035bbd89c1",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Corey Haines",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 4,
+      "bytes": 43876,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "outliers",
+      "directory": "outliers",
+      "category": "content-growth",
+      "path": "skills/content-growth/outliers",
+      "description": "Rank a single matched channel/platform/format cohort of authorized exported post metrics by median view multiple, then analyze the strongest topics and hooks.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "chris-jk/claude-outliers",
+        "url": "https://github.com/chris-jk/claude-outliers",
+        "commit": "6ab4941449aece56b7266e93b5bf22123ec28fcd",
+        "commit_short": "6ab4941449ae",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Chris James",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Python 3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 8041,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": false
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "reel-ideation",
+      "directory": "reel-ideation",
+      "category": "content-growth",
+      "path": "skills/content-growth/reel-ideation",
+      "description": "Build original short-form ideas, evidence-linked competitor comparisons, three hook variants and a record sheet from authorized public observations or personal exports.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "jsath/claude-skills",
+        "url": "https://github.com/jsath/claude-skills",
+        "commit": "df90df6e04e65110b9b6e7a3445fde91660bc8df",
+        "commit_short": "df90df6e04e6",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "johannships",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Python 3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 5,
+      "bytes": 14629,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": false
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "reel-scorecard",
+      "directory": "reel-scorecard",
+      "category": "content-growth",
+      "path": "skills/content-growth/reel-scorecard",
+      "description": "Reads trial-reel and TikTok results at 72 hours and says which hook won each idea, which reel to graduate to the main feed (the creator taps it), which hooks to kill and which ideas to retire, using matched windows and one data source so numbers are comparable. Reads authorized analytics exports and joins them to an experiment ledger, and writes SCORECARD.md plus a weekly learning log that changes at most one rule a week. Use for 'scorecard', 'which hook won', 'what should I graduate', '72 hour results', 'how did the trials do'.",
+      "version": "1.0.0",
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "jsath/claude-skills",
+        "url": "https://github.com/jsath/claude-skills",
+        "commit": "df90df6e04e65110b9b6e7a3445fde91660bc8df",
+        "commit_short": "df90df6e04e6",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "johannships",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Python 3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 3,
+      "bytes": 12501,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": false
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "social",
+      "directory": "social",
+      "category": "content-growth",
+      "path": "skills/content-growth/social",
+      "description": "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X, it's Y' or broetry. For content strategy, see content-strategy. For paid ads, see ad-creative. For press, see public-relations.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "coreyhaines31/marketingskills",
+        "url": "https://github.com/coreyhaines31/marketingskills",
+        "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+        "commit_short": "47035bbd89c1",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Corey Haines",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 13,
+      "bytes": 129729,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "viral-reel-playbook",
+      "directory": "viral-reel-playbook",
+      "category": "content-growth",
+      "path": "skills/content-growth/viral-reel-playbook",
+      "description": "A playbook for short educational videos (Reels, TikTok, Shorts) that hold viewers and turn them into clients. Covers what to be known for (Sam Stoffel, one problem you've solved), the three questions before every video (Elliott Vitzthum: who's watching, why care, what they remember), the funnel job of each video (Dan Martell, top, middle and bottom of funnel), five watch-longer patterns (Chris Chung), the one-take truth format for fear of posting (Benji Wilkins), and the fonts and caption look (Kalyl). Use when the user says \"viral-reel-playbook\", \"reel-playbook\" or \"viral-edu-format\", asks to write, fix or rehook a short video script, hook or video brief, says \"make people watch longer\", \"retention hook\" or \"rehook\", wants an educational video that holds viewers to the end, asks \"why is nobody watching\", \"should I post more\", \"what should I be known for\", \"what's my niche\", \"how do I make money from content\", \"what kind of video should this be\", \"top/middle/bottom of funnel\", \"content mix\" or \"which videos bring clients\", says they're scared to post or keep putting it off, wants a one-take or \"I froze\" video, or asks which fonts, colors or caption style to use.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "s77sh/viral-reel-playbook",
+        "url": "https://github.com/s77sh/viral-reel-playbook",
+        "commit": "9f67857d5939b5b9c704e1b077698155c6a2d360",
+        "commit_short": "9f67857d5939",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Saeed Shahriar",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 11784,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": false
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "virality",
+      "directory": "virality",
+      "category": "content-growth",
+      "path": "skills/content-growth/virality",
+      "description": "Plan, script and review short-form videos (Instagram Reels, TikTok, YouTube Shorts) so they actually get watched, with hooks that do something extraordinary in the first 3 seconds. Use when the user wants a reel idea, a hook, a script, a storyboard, or wants to know why a post flopped. Built from the real winners and losers of 262 posts and 3.5M views on @jayantcreates.ai.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Ootto-AI/claude-virality-skill",
+        "url": "https://github.com/Ootto-AI/claude-virality-skill",
+        "commit": "542ed54b2c3684597157d8d91b79d3ae7ec2e137",
+        "commit_short": "542ed54b2c36",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Ootto",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 9348,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
     },
     {
       "name": "banner-design",
@@ -1571,6 +1971,74 @@
       "invocation": "auto"
     },
     {
+      "name": "seo-audit",
+      "directory": "seo-audit",
+      "category": "seo",
+      "path": "skills/seo/seo-audit",
+      "description": "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals, local SEO. Start here when someone just says their SEO is bad. For pages at scale, see programmatic-seo. For structured data, see schema. For AI search, see ai-seo.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "coreyhaines31/marketingskills",
+        "url": "https://github.com/coreyhaines31/marketingskills",
+        "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+        "commit_short": "47035bbd89c1",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Corey Haines",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 11,
+      "bytes": 89511,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "youtube-seo",
+      "directory": "youtube-seo",
+      "category": "seo",
+      "path": "skills/seo/youtube-seo",
+      "description": "Runs five agents that keep a YouTube channel's titles and descriptions matched to what people search for now: a Channel Reader that pulls the user's own video list and stats with their YouTube Data API key, YouTube Analytics OAuth or a pasted YouTube Studio export, a Niche Watcher that finds what is working right now for similar-size channels from public search results the API returns or the user provides, a Title Writer that drafts titles, descriptions and chapters for new videos, a Back Catalogue agent that picks old videos worth a refresh and drafts new versions, and a Change Tracker that records every change the user makes and compares before and after on matched windows. Use when a creator asks for YouTube SEO, better titles or descriptions, what is working in their niche, a back catalogue refresh, or says \"seo run\". Never invents search volumes or stats and never changes a video; drafts only.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "jsath/claude-skills",
+        "url": "https://github.com/jsath/claude-skills",
+        "commit": "df90df6e04e65110b9b6e7a3445fde91660bc8df",
+        "commit_short": "df90df6e04e6",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "johannships",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 6,
+      "bytes": 18504,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
       "name": "baseline-ui",
       "directory": "baseline-ui",
       "category": "ui-ux",
@@ -2268,6 +2736,434 @@
         "upstream_identical": null
       },
       "invocation": "auto"
+    },
+    {
+      "name": "yt-audit",
+      "directory": "yt-audit",
+      "category": "youtube",
+      "path": "skills/youtube/yt-audit",
+      "description": "Audit a YouTube channel end to end - packaging, consistency, the first fifteen seconds, and what to fix first. Use for \"audit my channel\", \"why isn't my channel growing\", \"review my videos\", or a pasted channel URL.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 2327,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "yt-chapters",
+      "directory": "yt-chapters",
+      "category": "youtube",
+      "path": "skills/youtube/yt-chapters",
+      "description": "Write YouTube chapters from a transcript, validated against YouTube's own rules so they actually render. Use for \"add chapters\", \"timestamps\", \"break this video into sections\".",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Python 3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 5124,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "yt-comment",
+      "directory": "yt-comment",
+      "category": "youtube",
+      "path": "skills/youtube/yt-comment",
+      "description": "Draft replies to YouTube comments in the creator's voice, triaged by which ones are worth answering. Use for \"reply to my comments\", \"handle the comment section\", \"someone asked X\", or a pasted comment thread.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 2304,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "yt-edit",
+      "directory": "yt-edit",
+      "category": "youtube",
+      "path": "skills/youtube/yt-edit",
+      "description": "Turn a raw recording's transcript into an edit decision list - dead air, filler cues and retakes, with timecodes. Use for \"edit this\", \"cut the dead space\", \"tighten this video\", \"I rambled\", or any request to shorten footage from a transcript.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Python 3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 5883,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "yt-package",
+      "directory": "yt-package",
+      "category": "youtube",
+      "path": "skills/youtube/yt-package",
+      "description": "Write and lint the title and thumbnail for a YouTube video as one pairing, checking truncation, duplication and vagueness before publish. Use for \"title ideas\", \"what should I call this\", \"thumbnail text\", \"my CTR is bad\", packaging, or any request to rename or repackage an existing video.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Python 3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 6383,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "yt-plan",
+      "directory": "yt-plan",
+      "category": "youtube",
+      "path": "skills/youtube/yt-plan",
+      "description": "Plan a week or a month of YouTube uploads - what to post, when, and in what order, sized to the creator's actual capacity. Use for \"plan my week\", \"content calendar\", \"what should I post\", \"I have no idea what to make next\".",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 2097,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "yt-retention",
+      "directory": "yt-retention",
+      "category": "youtube",
+      "path": "skills/youtube/yt-retention",
+      "description": "Read a YouTube Studio audience-retention export and find where viewers actually leave, then say what to change. Use for \"why do people stop watching\", \"my retention is bad\", a pasted retention chart or CSV, or \"fix my pacing\".",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Python 3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 6362,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "yt-script",
+      "directory": "yt-script",
+      "category": "youtube",
+      "path": "skills/youtube/yt-script",
+      "description": "Write a YouTube video script from a raw idea - hook options off 21 formulas, scored, then the full spoken script with the retention beats marked. Use whenever the user wants a video script, a hook, an opening line, \"what should I say\", \"write my next video\", or is about to record and does not have the first fifteen seconds yet.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Python 3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 3,
+      "bytes": 18282,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "yt-seo",
+      "directory": "yt-seo",
+      "category": "youtube",
+      "path": "skills/youtube/yt-seo",
+      "description": "Write the description, tags and search-facing text for a YouTube video, aimed at the query a real person types. Use for \"write my description\", \"tags\", \"SEO\", \"help this video get found\", \"nobody is finding this\".",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 2176,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "yt-shorts",
+      "directory": "yt-shorts",
+      "category": "youtube",
+      "path": "skills/youtube/yt-shorts",
+      "description": "Find the Shorts hiding inside a long video and write them, using the transcript to pick self-contained moments. Use for \"cut this into shorts\", \"clip this\", \"repurpose this video\", \"what should I clip\".",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [],
+      "coordinates": null,
+      "files": 1,
+      "bytes": 1516,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": false,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
+    },
+    {
+      "name": "yt-viral",
+      "directory": "yt-viral",
+      "category": "youtube",
+      "path": "skills/youtube/yt-viral",
+      "description": "Find what is actually working in the user's niche on YouTube and rank it by how far each video beat its own channel, then name the formula. Use for \"what's working right now\", \"find viral videos in my niche\", \"why did this blow up\", competitor research, or a swipe file.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "upstream",
+      "upstream": {
+        "repo": "Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "commit_short": "a2feb2104981",
+        "ref": "main"
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "Jake Schincariol",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "Python 3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": null,
+      "files": 2,
+      "bytes": 5321,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": true
+      },
+      "invocation": "auto",
+      "vendor_policy": "pinned-review"
     }
   ],
   "integrity": {
@@ -2293,5 +3189,22 @@
     "effect_presets": 50,
     "scene_formats": 20,
     "official_remotion_skills": "direct upstream installation only"
+  },
+  "content_growth_extension": {
+    "new_skills": 22,
+    "upstream_payloads": 21,
+    "adapted": [
+      "outliers",
+      "viral-reel-playbook",
+      "reel-ideation",
+      "reel-scorecard"
+    ],
+    "external_integrations": [
+      "remotion-dev/skills",
+      "Remocn/remocn"
+    ],
+    "deferred": [
+      "Mohcen56/ytb-research-skills (depends on project tools and overlaps existing collectors)"
+    ]
   }
 }

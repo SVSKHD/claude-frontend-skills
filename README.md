@@ -1,9 +1,9 @@
 # claude-frontend-skills
 
-A pinned, verified collection of **60 UI/UX, frontend, video-production and Instagram skills** for Claude Code,
+A pinned, verified collection of **83 UI/UX, frontend, video-production, Instagram, YouTube, SEO and content growth skills** for Claude Code,
 with an idempotent installer so a fresh cloud session can restore them in one step.
 
-Generated 2026-12-14T13:36:37+00:00.
+Updated with the pinned content-growth extension.
 
 ## Why this exists
 
@@ -29,7 +29,7 @@ What works on which surface, the upload-ZIP fallback and the limits are in `docs
 git clone https://github.com/SVSKHD/claude-frontend-skills
 cd claude-frontend-skills
 ./scripts/install.sh          # into ~/.claude/skills
-./scripts/verify.sh           # confirm all 60 land correctly
+./scripts/verify.sh           # confirm all installed skills
 ```
 
 Then restart Claude Code so it re-reads the skill directory.
@@ -153,6 +153,14 @@ All MIT. These write drafts; none of them posts to Instagram.
 
 See [Instagram skills](docs/INSTAGRAM.md) for multi-account profiles, Telugu text, and using the upstream plugin instead.
 
+## Content growth and YouTube extension — 22 additional skills
+
+- **YouTube (11):** yt-script, yt-package, yt-retention, yt-viral, yt-seo, yt-audit, yt-edit, yt-comment, yt-plan, yt-shorts, yt-chapters.
+- **Growth (9):** content-growth-engine, virality, outliers, viral-reel-playbook, reel-ideation, reel-scorecard, ab-testing, content-strategy, social.
+- **SEO (2):** youtube-seo, seo-audit.
+
+Use the new profiles rather than loading the entire hub for a brand-specific job. See [Content growth setup](docs/CONTENT-GROWTH.md) for data/approval boundaries, dependency resolution and upstream details.
+
 ## Scripts
 
 | Script | What it does |
@@ -170,6 +178,7 @@ See [Instagram skills](docs/INSTAGRAM.md) for multi-account profiles, Telugu tex
 --dest DIR           explicit destination
 --only a,b,c         subset by skill directory name
 --category ui-ux,animation
+--profile motiondozze  named skill subset (also supported by verify.sh)
 --force              replace skills this hub owns (still never touches others)
 --link               symlink instead of copy (for local development)
 --dry-run            print what would happen

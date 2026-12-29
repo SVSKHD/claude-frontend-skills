@@ -6,24 +6,29 @@
 #   ./scripts/verify.sh --hub          # verify the hub's own copies
 #   ./scripts/verify.sh --json
 #   ./scripts/verify.sh --category video-production
+#   ./scripts/verify.sh --profile motiondozze
+#   ./scripts/verify.sh --only yt-viral,yt-script
 #
 # Checks, per skill: SKILL.md exists; frontmatter parses and carries name +
 # description; the yaml name matches the directory (or is a known alias);
 # supporting files present; symlinks resolve; declared dependencies available.
 set -uo pipefail
 HUB="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-DEST="$HOME/.claude/skills"; JSON=0; USEHUB=0; CATEGORY=""
+DEST="$HOME/.claude/skills"; JSON=0; USEHUB=0; CATEGORY=""; PROFILE=""; ONLY=""
 while [ $# -gt 0 ]; do
   case "$1" in
     --dest) DEST="${2:?}"; shift ;;
     --hub)  USEHUB=1 ;;
+    --profile) PROFILE="${2:?--profile needs a name}"; shift ;;
+    --only) ONLY="${2:?--only needs a list}"; shift ;;
     --category) CATEGORY="${2:?--category needs a name}"; shift ;;
     --json) JSON=1 ;;
     -h|--help) sed -n '2,12p' "$0"; exit 0 ;;
     *) echo "unknown option: $1" >&2; exit 2 ;;
   esac; shift
 done
-export HUB DEST JSON USEHUB CATEGORY
+SELECTION="$(python3 "$HUB/scripts/select-skills.py" --profile "$PROFILE" --only "$ONLY" --category "$CATEGORY")" || exit $?
+export HUB DEST JSON USEHUB CATEGORY SELECTION
 python3 - <<'PY'
 import json, os, re, shutil, sys, subprocess
 HUB=os.environ["HUB"]; DEST=os.environ["DEST"]
@@ -54,7 +59,8 @@ except (OSError, KeyError, IndexError, ValueError, StopIteration):
     IG=None
 
 category=os.environ["CATEGORY"]
-selected=[s for s in man["skills"] if not category or s["category"]==category]
+chosen=set(os.environ["SELECTION"].splitlines())
+selected=[s for s in man["skills"] if f"{s['category']}:{s['directory']}" in chosen]
 if not selected:
     sys.exit("unknown or empty category: "+category)
 
@@ -116,7 +122,8 @@ for s in selected:
                                   else "dependency missing: ") + dep["what"])
     hard=[p for p in r["problems"] if "SKILL.md" in p or "frontmatter" in p
           or "not found" in p or "broken symlink" in p
-          or p.startswith("dependency missing")]
+          or p.startswith("dependency missing")
+          or (s["category"] in ("content-growth","youtube","seo") and (p.startswith("name ") or p.startswith("file count")))]
     if hard: r["status"]="FAIL"; bad+=1
     elif r["problems"]: r["status"]="WARN"; warn+=1
     else: r["status"]="OK"; ok+=1
@@ -130,7 +137,7 @@ else:
     for r in rows:
         print(f"{r['skill']:<32}{r['category']:<20}{r['status']:<8}{'; '.join(r['problems'])[:70]}")
     print(f"\nOK={ok}  WARN={warn}  FAIL={bad}  (of {len(rows)})")
-    optin=[s['directory'] for s in man['skills'] if not s['model_invocable'] and (not category or s['category']==category)]
+    optin=[s['directory'] for s in selected if not s['model_invocable']]
     print(f"\nUser-only (slash command; Claude cannot invoke these): {', '.join(optin)}")
 sys.exit(1 if bad else 0)
 PY
