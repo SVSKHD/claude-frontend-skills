@@ -6,6 +6,7 @@
 #   ./scripts/install.sh --dest DIR      # explicit destination
 #   ./scripts/install.sh --only a,b,c    # subset by directory name
 #   ./scripts/install.sh --category ui-ux,animation
+#   ./scripts/install.sh --profile motiondozze
 #   ./scripts/install.sh --force         # overwrite skills already present
 #   ./scripts/install.sh --link          # symlink instead of copy
 #   ./scripts/install.sh --dry-run
@@ -17,13 +18,14 @@ set -uo pipefail
 
 HUB="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DEST="$HOME/.claude/skills"
-ONLY=""; CATS=""; FORCE=0; LINK=0; DRY=0
+ONLY=""; CATS=""; PROFILE=""; FORCE=0; LINK=0; DRY=0
 
 while [ $# -gt 0 ]; do
   case "$1" in
     --project)  DEST="$PWD/.claude/skills" ;;
     --dest)     DEST="${2:?--dest needs a path}"; shift ;;
     --only)     ONLY="${2:?--only needs a list}"; shift ;;
+    --profile)  PROFILE="${2:?--profile needs a name}"; shift ;;
     --category) CATS="${2:?--category needs a list}"; shift ;;
     --force)    FORCE=1 ;;
     --link)     LINK=1 ;;
@@ -34,13 +36,8 @@ while [ $# -gt 0 ]; do
   shift
 done
 
-MAP="$HUB/scripts/categories.txt"
-[ -f "$MAP" ] || { echo "missing $MAP" >&2; exit 1; }
-
-in_list() { # needle, comma-list
-  [ -z "$2" ] && return 0
-  printf '%s' ",$2," | grep -q ",$1,"
-}
+command -v python3 >/dev/null || { echo "python3 is required" >&2; exit 1; }
+SELECTION="$(python3 "$HUB/scripts/select-skills.py" --profile "$PROFILE" --only "$ONLY" --category "$CATS")" || exit $?
 
 # The ig-* skills also ship as the instagram-agent plugin. Where that plugin is
 # installed for this user, skip them so each skill does not appear twice.
@@ -49,7 +46,7 @@ if [ "$DEST" = "$HOME/.claude/skills" ] && grep -q '"instagram-agent@' "$HOME/.c
   IG_PLUGIN=1
 fi
 
-mkdir -p "$DEST"
+[ "$DRY" = 1 ] || mkdir -p "$DEST" || exit 1
 inst=0; skip=0; over=0; fail=0
 
 echo "hub:         $HUB"
@@ -59,8 +56,6 @@ echo
 
 while IFS=: read -r cat name; do
   [ -z "${name:-}" ] && continue
-  in_list "$name" "$ONLY" || continue
-  in_list "$cat"  "$CATS" || continue
 
   src="$HUB/skills/$cat/$name"
   dst="$DEST/$name"
@@ -90,9 +85,13 @@ while IFS=: read -r cat name; do
   tmp="$dst.hub-tmp.$$"
   rm -rf "$tmp"
   if [ "$LINK" = 1 ]; then
-    ln -s "$src" "$tmp"
+    ln -s "$src" "$tmp"; staged=$?
   else
-    cp -R "$src" "$tmp"
+    cp -R "$src" "$tmp"; staged=$?
+  fi
+  if [ "$staged" != 0 ] || [ ! -f "$tmp/SKILL.md" ]; then
+    rm -rf "$tmp"
+    printf '  %-32s FAIL   could not stage skill\n' "$name"; fail=$((fail+1)); continue
   fi
   rm -rf "$dst"
   if mv "$tmp" "$dst" 2>/dev/null; then
@@ -101,7 +100,7 @@ while IFS=: read -r cat name; do
     rm -rf "$tmp"
     printf '  %-32s FAIL   could not move into place\n' "$name"; fail=$((fail+1))
   fi
-done < "$MAP"
+done <<< "$SELECTION"
 
 echo
 echo "installed=$inst (replaced=$over)  skipped=$skip  failed=$fail"

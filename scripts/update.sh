@@ -72,6 +72,9 @@ for key,skills in sorted(bykey.items()):
                     cand=dp; break
         if not cand:
             print(f"    !! {s['directory']}: not found upstream — LEFT UNCHANGED"); continue
+        if s.get("vendor_policy") == "pinned-review":
+            print(f"    {s['directory']}: pinned-review; review and update explicitly")
+            continue
         dst=os.path.join(HUB,s["path"])
         shutil.rmtree(dst, ignore_errors=True); shutil.copytree(cand,dst)
         print(f"    updated {s['directory']}")

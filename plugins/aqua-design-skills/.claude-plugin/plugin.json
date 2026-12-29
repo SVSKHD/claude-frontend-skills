@@ -1,8 +1,8 @@
 {
   "name": "aqua-design-skills",
   "displayName": "Aqua Design Skills",
-  "version": "1.4.0",
-  "description": "61 design, frontend, video-production and Instagram skills, including Aquakart Motion Studio and 50 original effect evaluators.",
+  "version": "1.5.0",
+  "description": "83 design, frontend, animation, video-production, Instagram, YouTube, SEO and content-growth skills.",
   "author": {
     "name": "SVSKHD",
     "url": "https://github.com/SVSKHD"
@@ -22,6 +22,9 @@
     "video-production",
     "motion-graphics",
     "instagram",
-    "aquakart-motion-studio"
+    "aquakart-motion-studio",
+    "youtube",
+    "seo",
+    "content-growth"
   ]
 }

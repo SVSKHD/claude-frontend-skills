@@ -1,6 +1,6 @@
 # NOTICE — third-party attribution
 
-claude-frontend-skills redistributes skills authored by other people. Every upstream
+claude-frontend-skills redistributes skills authored by other people. Every redistributed upstream
 is MIT or Apache-2.0 licensed, which permits redistribution provided the
 copyright notice and licence text travel with the copy. The full licence text
 for each upstream is in `licenses/`.
@@ -95,3 +95,14 @@ installation route and the version actually in service.
 ## Video production upstream integration
 
 The official Remotion Agent Skills are not redistributed here. Install them directly from https://github.com/remotion-dev/skills using its documented installer. Review the Remotion runtime license independently before rendering commercially. The original effect evaluators and scene recipes in this hub are MIT-licensed.
+
+## Content growth extension — pinned and reviewed
+
+- **Jakeschincariol/youtube-agent-skill** — MIT, Copyright notice in `licenses/youtube-agent.LICENSE`. Commit `a2feb2104981a375ffd4f87ee04f4f5344ac43c6`. Skills: `yt-audit`, `yt-chapters`, `yt-comment`, `yt-edit`, `yt-package`, `yt-plan`, `yt-retention`, `yt-script`, `yt-seo`, `yt-shorts`, `yt-viral`.
+- **Ootto-AI/claude-virality-skill** — MIT, Copyright notice in `licenses/ootto-virality.LICENSE`. Commit `542ed54b2c3684597157d8d91b79d3ae7ec2e137`. Skills: `virality`.
+- **chris-jk/claude-outliers** — MIT, Copyright notice in `licenses/claude-outliers.LICENSE`. Commit `6ab4941449aece56b7266e93b5bf22123ec28fcd`. Skills: `outliers` (hub adaptation).
+- **s77sh/viral-reel-playbook** — MIT, Copyright notice in `licenses/viral-reel-playbook.LICENSE`. Commit `9f67857d5939b5b9c704e1b077698155c6a2d360`. Skills: `viral-reel-playbook` (hub adaptation).
+- **jsath/claude-skills** — MIT, Copyright notice in `licenses/johann-skills.LICENSE`. Commit `df90df6e04e65110b9b6e7a3445fde91660bc8df`. Skills: `reel-ideation` (hub adaptation), `reel-scorecard` (hub adaptation), `youtube-seo`.
+- **coreyhaines31/marketingskills** — MIT, Copyright notice in `licenses/marketingskills.LICENSE`. Commit `47035bbd89c1b472dc54c011189d234d68e9c234`. Skills: `ab-testing`, `content-strategy`, `social`, `seo-audit`.
+
+Hub adaptations use authorized exports in place of external connectors/scrapers, omit a sample image, and preserve attribution. All new upstream entries require review before updating; the generic content-growth-engine is locally authored. Official Remotion and Remocn remain explicit optional upstream integrations; check runtime licensing and dependency permissions.
