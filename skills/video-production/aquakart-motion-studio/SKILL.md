@@ -3,6 +3,8 @@ name: aquakart-motion-studio
 description: Plan, create, review and render original premium short-form product, sales and educational videos for Aquakart. Route video projects through the appropriate motion, caption, brand and QA skills.
 ---
 # Aquakart Motion Studio
+
+**Start with `aquakart-content-framework`**: it names the skills, story structure, checks and content record for every Aquakart piece.
 Use this as the video orchestration entry point, not the frontend premium-ui-ux skill.
 
 ## Mandatory standards

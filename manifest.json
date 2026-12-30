@@ -3,7 +3,7 @@
   "name": "claude-frontend-skills",
   "generated_at": "2026-12-29T15:18:48.392790+00:00",
   "generated_by": "Content growth extension (pinned upstream payloads)",
-  "skill_count": 83,
+  "skill_count": 84,
   "categories": {
     "accessibility": 1,
     "animation": 11,
@@ -15,7 +15,7 @@
     "performance": 3,
     "seo": 2,
     "ui-ux": 6,
-    "video-production": 12,
+    "video-production": 13,
     "youtube": 11
   },
   "upstreams": [
@@ -2411,7 +2411,65 @@
         "voice-sync"
       ],
       "files": 5,
-      "bytes": 20018,
+      "bytes": 20154,
+      "verification": {
+        "skill_md": true,
+        "frontmatter_valid": true,
+        "supporting_files": true,
+        "upstream_identical": null
+      },
+      "invocation": "auto"
+    },
+    {
+      "name": "aquakart-content-framework",
+      "directory": "aquakart-content-framework",
+      "category": "video-production",
+      "path": "skills/video-production/aquakart-content-framework",
+      "description": "The permanent quality framework for every piece of Aquakart content (reel, greeting or festival reel, static post, carousel, cover, promotional creative). Use it FIRST, before the other Aquakart, video, design or ig-* skills. It says which skills each format needs, what those skills mean for video and social images, the story structure, the eleven quality checks, and the content record that must pass before anything is scheduled.",
+      "version": null,
+      "model_invocable": true,
+      "origin": "local",
+      "upstream": {
+        "repo": "SVSKHD/claude-frontend-skills",
+        "url": "https://github.com/SVSKHD/claude-frontend-skills",
+        "commit": null,
+        "commit_short": "",
+        "ref": null
+      },
+      "license": {
+        "spdx": "MIT",
+        "holder": "claude-frontend-skills contributors",
+        "redistribution": "permitted with attribution"
+      },
+      "dependencies": [
+        {
+          "what": "python3",
+          "kind": "exe",
+          "probe": [
+            "python3"
+          ],
+          "optional": false
+        }
+      ],
+      "coordinates": [
+        "aquakart-brand",
+        "aquakart-motion-studio",
+        "aquakart-reel-style",
+        "instagram-brands",
+        "ig-caption",
+        "ig-reel",
+        "banner-design",
+        "kinetic-typography",
+        "liquid-motion",
+        "motion-direction",
+        "premium-transitions",
+        "product-cinematography",
+        "technical-explainer",
+        "video-qa",
+        "voice-sync"
+      ],
+      "files": 6,
+      "bytes": 23216,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -2464,7 +2522,7 @@
         "voice-sync"
       ],
       "files": 13,
-      "bytes": 114824,
+      "bytes": 114960,
       "verification": {
         "skill_md": true,
         "frontmatter_valid": true,
@@ -3185,7 +3243,7 @@
   "video_production_extension": {
     "version": "1.4.0",
     "date": "2026-12-25",
-    "local_skills": 12,
+    "local_skills": 13,
     "effect_presets": 50,
     "scene_formats": 20,
     "official_remotion_skills": "direct upstream installation only"

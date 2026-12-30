@@ -77,3 +77,8 @@ evaluators. The tests verify counts, reference integrity, finite and bounded
 values, endpoints, and deterministic repeated calls; they do not validate
 rendered pixels, narration quality or a finished MP4. Use an approved renderer
 and complete the end-to-end smoke test before automating video production.
+
+## Aquakart content framework
+
+`aquakart-content-framework` is the entry point for every Aquakart reel, greeting, post and cover. It names the skills each format needs, translates the web-design and hook skills for video, and `scripts/content_record.py RUN_FOLDER` refuses a piece without evidence for the skills used or with a check under 80.
+Test: `python3 skills/video-production/aquakart-content-framework/scripts/test_content_record.py`

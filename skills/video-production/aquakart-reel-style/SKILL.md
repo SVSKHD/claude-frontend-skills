@@ -4,6 +4,8 @@ description: Aquakart's mandatory luxury reel production standards (28-32 s, pro
 ---
 # Aquakart reel style
 
+**Start with `aquakart-content-framework`**: it names the skills, story structure, checks and content record for every Aquakart piece.
+
 ## Read first: permanent production standards
 Every Aquakart reel, on any topic, must follow [references/production-standards.md](references/production-standards.md): hook and retention gates,
 luxury look, storytelling and motion direction, transitions, captions, Telugu pronunciation and sync checks.
