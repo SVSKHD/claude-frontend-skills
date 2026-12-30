@@ -159,6 +159,7 @@
     "video-production": [
       "animated-infographics",
       "aquakart-brand",
+      "aquakart-content-framework",
       "aquakart-motion-studio",
       "aquakart-reel-style",
       "kinetic-typography",
@@ -212,6 +213,7 @@
       "youtube-seo",
       "animated-infographics",
       "aquakart-brand",
+      "aquakart-content-framework",
       "aquakart-motion-studio",
       "aquakart-reel-style",
       "kinetic-typography",
@@ -277,6 +279,20 @@
     ],
     "yt-viral": [
       "yt-script"
+    ],
+    "aquakart-content-framework": [
+      "instagram-brands",
+      "ig-caption",
+      "ig-reel",
+      "banner-design",
+      "aquakart-brand",
+      "aquakart-motion-studio",
+      "aquakart-reel-style",
+      "kinetic-typography",
+      "motion-direction",
+      "premium-transitions",
+      "video-qa",
+      "voice-sync"
     ]
   }
 }

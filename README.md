@@ -1,6 +1,6 @@
 # claude-frontend-skills
 
-A pinned, verified collection of **83 UI/UX, frontend, video-production, Instagram, YouTube, SEO and content growth skills** for Claude Code,
+A pinned, verified collection of **84 UI/UX, frontend, video-production, Instagram, YouTube, SEO and content growth skills** for Claude Code,
 with an idempotent installer so a fresh cloud session can restore them in one step.
 
 Updated with the pinned content-growth extension.
@@ -111,12 +111,13 @@ tool **refuses** these, so Claude cannot run them even when told to by name. Run
 as slash commands: `/review-animations`, `/high-end-visual-design`, `/minimalist-ui`.
 
 
-### `skills/video-production/` — 12 local skills
+### `skills/video-production/` — 13 local skills
 
 | Skill | Purpose |
 | --- | --- |
 | `animated-infographics` | Create accurate animated comparisons, charts, counters, step diagrams, grids and metric callouts for ads and educational videos. |
 | `aquakart-brand` | Apply the original Aquakart logo, verified brand palette and website consistently on every frame of reels and every approved social post. |
+| `aquakart-content-framework` | The permanent quality framework for every piece of Aquakart content (reel, greeting or festival reel, static post, carousel, cover, promotional creative). Use it FIRST, before the other Aquakart, video, design or ig-* skills. It says which skills each format needs, what those skills mean for video and social images, the story structure, the eleven quality checks, and the content record that must pass before anything is scheduled. |
 | `aquakart-motion-studio` | Plan, create, review and render original premium short-form product, sales and educational videos for Aquakart. Route video projects through the appropriate motion, caption, brand and QA skills. |
 | `aquakart-reel-style` | Aquakart's mandatory luxury reel production standards (28-32 s, problem visible in the first two seconds, cinematic emerald/champagne/ivory look, varied motivated transitions, word-synced Telugu captions with English subtitles, original logo on every frame, approved AI Awaaz narrators with a pronunciation dictionary, retention and QA gates, SEO templates for Instagram, Threads and YouTube). Use with aquakart-motion-studio for softener, sand filter, iron filter, RO purifier and other Aquakart water-treatment reels. |
 | `kinetic-typography` | Create readable, timed Telugu and English animated typography, text reveals, stagger, keyword emphasis and karaoke captions for video. |
